@@ -1,0 +1,1155 @@
+{
+ "overall": {
+  "Belen Jesuit Prep School": {
+   "B3V8": 52,
+   "B2F8": 21,
+   "B1F8": 52,
+   "B2V8": 75,
+   "B1V8": 100
+  },
+  "Berkeley Prep School": {
+   "B2-": 8.0,
+   "G1F4": 10.0,
+   "B1F4": 5.0,
+   "BJ4": 19.0,
+   "B1V8": 26.0
+  },
+  "Boone High School": {
+   "G2-": 1.0,
+   "G1F4": 21.0,
+   "BJ4": 15.0
+  },
+  "Cape Coral Rowing Club": {
+   "G2-": 15.0,
+   "B1F4": 4.0,
+   "BJ4": 9.0,
+   "BL4": 16.0,
+   "B1V4": 7.0
+  },
+  "Capital City Rowing": {
+   "B2-": 7.0,
+   "B1F4": 7.0,
+   "B2V4": 12.0,
+   "GJ8": 42.0,
+   "B1V4": 25.0,
+   "G1V8": 42.0
+  },
+  "Winter Park High School": {
+   "G4V8": 37.0,
+   "G3V8": 45.0,
+   "B2-": 13.0,
+   "B2F8": 60.0,
+   "B1F8": 30.0,
+   "G2V8": 75.0,
+   "BJ4": 18.0,
+   "BL8": 45.0,
+   "B1V4": 3.0,
+   "G1V8": 100.0,
+   "B1V8": 64.0
+  },
+  "Episcopal School of Jacksonville": {
+   "G3V8": 34.0,
+   "G2V8": 48.0,
+   "B2V8": 38.0,
+   "B1V8": 42.0
+  },
+  "First Coast Rowing Club": {
+   "G2-": 13.0,
+   "B2V4": 26.0,
+   "GL4": 38.0,
+   "B1V4": 32.0
+  },
+  "Gainesville Area Rowing": {
+   "B1F4": 27.0,
+   "G2V4": 56.0,
+   "GJ4": 10.0,
+   "G1V4": 37.0,
+   "B1V4": 50.0
+  },
+  "Halifax Rowing Association": {
+   "G2-": 8.0,
+   "BL4": 15.0,
+   "G1V4": 17.0,
+   "B1V8": 34.0
+  },
+  "Hillsborough High School": {
+   "GJ4": 9.0,
+   "BJ4": 6.0,
+   "GL4": 18.0,
+   "BL4": 28.0,
+   "G1V4": 25.0,
+   "B1V4": 9.0
+  },
+  "Lake Brantley High School": {
+   "B2-": 12.0,
+   "G1F4": 15.0,
+   "G2V4": 20.0,
+   "BJ4": 12.0,
+   "BL8": 39.0,
+   "G1V4": 23.0
+  },
+  "Lake County Rowing Association": {
+   "G2-": 10.0,
+   "G1F4": 11.0,
+   "BJ4": 16.0,
+   "GJ8": 48.0,
+   "B1V4": 5.0
+  },
+  "Miami Beach Rowing Club": {
+   "G1F4": 36.0,
+   "B1F4": 15.0,
+   "B1F8": 23.0,
+   "B2V4": 30.0,
+   "GJ8": 65.0,
+   "BJ8": 65.0,
+   "GL4": 21.0,
+   "BL8": 52.0,
+   "G1V4": 28.0,
+   "B1V4": 37.0
+  },
+  "Miami Rowing Club": {
+   "B2-": 15.0,
+   "B1F4": 12.0,
+   "G1F8": 60.0,
+   "B1F8": 28.0,
+   "B2V4": 38.0,
+   "BL8": 60.0,
+   "G1V4": 32.0,
+   "B1V4": 23.0
+  },
+  "North Palm Beach Rowing Club": {
+   "B2-": 3.0,
+   "B1F4": 28.0,
+   "G2V4": 23.0,
+   "BJ4": 13.0,
+   "G1V4": 50.0,
+   "B1V8": 30.0
+  },
+  "NSU University School": {
+   "G2-": 9.0,
+   "G1F4": 9.0,
+   "B1F4": 2.0,
+   "B2V4": 17.0,
+   "BJ4": 24.0,
+   "BJ8": 48.0,
+   "B1V4": 17.0
+  },
+  "Orlando Area Rowing Society": {
+   "G4V8": 43.0,
+   "B4V8": 93.0,
+   "G3V8": 60.0,
+   "B3V8": 60.0,
+   "G2F8": 32.0,
+   "B2F8": 57.0,
+   "G1F4": 3.0,
+   "G1F8": 52.0,
+   "B1F8": 39.0,
+   "G2V8": 56.0,
+   "B2V8": 56.0,
+   "BJ4": 3.0,
+   "BL8": 34.0,
+   "G1V8": 64.0,
+   "B1V8": 74.0
+  },
+  "Edgewater High School": {
+   "G1F4": 5.0,
+   "B1F4": 10.0,
+   "B2V4": 29.0,
+   "GJ4": 13.0,
+   "BL4": 24.0,
+   "B1V4": 28.0
+  },
+  "Palm Beach Crew": {
+   "B2-": 1.0
+  },
+  "Palm River Training Center": {
+   "G1V4": 13.0,
+   "B1V4": 4.0
+  },
+  "Pine Crest School": {
+   "B2-": 5.0,
+   "G1F4": 28.0,
+   "B1F4": 21.0,
+   "B1F8": 26.0,
+   "GJ4": 33.0,
+   "BJ4": 38.0,
+   "BJ8": 56.0,
+   "GL4": 24.0,
+   "BL4": 38.0,
+   "G1V8": 50.0
+  },
+  "Plant High School": {
+   "G1F4": 2.0,
+   "G1F8": 30.0,
+   "GJ4": 7.0,
+   "G1V8": 46.0,
+   "B1V8": 46.0
+  },
+  "Ransom Everglades School": {
+   "B2-": 4.0,
+   "G1F4": 8.0,
+   "GJ4": 12.0,
+   "BJ4": 21.0,
+   "BJ8": 38.0
+  },
+  "ROCCS": {
+   "G2-": 12.0,
+   "G1F4": 18.0,
+   "B1F4": 13.0,
+   "BL4": 21.0
+  },
+  "Sarasota Crew": {
+   "G4V8": 82.0,
+   "B4V8": 69.0,
+   "G3V8": 52.0,
+   "B3V8": 45.0,
+   "G2F8": 87.0,
+   "B2F8": 93.0,
+   "G1F8": 45.0,
+   "B1F8": 60.0,
+   "G2V8": 65.0,
+   "B2V8": 65.0,
+   "BJ8": 75.0,
+   "BL8": 30.0,
+   "G1V8": 74.0,
+   "B1V8": 86.0
+  },
+  "Sebastian River High School": {
+   "G2-": 2.0
+  },
+  "Sebastian River Rowing": {
+   "B1F4": 9.0,
+   "BJ4": 10.0,
+   "GJ8": 56.0
+  },
+  "South Orlando Rowing Association": {
+   "G2-": 4.0,
+   "GJ4": 38.0,
+   "B1V4": 13.0
+  },
+  "Space Coast Crew": {
+   "B3V8": 39.0,
+   "B1F8": 18.0,
+   "B2V8": 42.0,
+   "GJ4": 15.0,
+   "GJ8": 75.0,
+   "G1V8": 86.0,
+   "B1V8": 56.0
+  },
+  "St. Thomas Aquinas High School": {
+   "G2-": 3.0,
+   "B1F4": 1.0,
+   "B2V4": 13.0,
+   "GJ4": 28.0,
+   "BJ4": 7.0,
+   "GJ8": 38.0,
+   "G1V4": 15.0,
+   "B1V4": 19.0
+  },
+  "Tampa Catholic High School": {
+   "B2-": 2.0,
+   "BJ4": 2.0,
+   "G1V4": 11.0
+  },
+  "Tampa Prep School": {
+   "B2-": 6.0,
+   "G1F4": 4.0,
+   "B1F4": 6.0,
+   "B2V4": 8.0,
+   "GJ4": 6.0,
+   "BL4": 18.0,
+   "G1V4": 21.0,
+   "B1V4": 11.0
+  },
+  "Team Tampa Rowing": {
+   "G3V8": 39.0,
+   "G2-": 6.0,
+   "B2-": 10.0,
+   "G2F8": 43.0,
+   "B2F8": 28.0,
+   "G1F8": 39.0,
+   "B1F8": 34.0,
+   "G2V8": 42.0,
+   "B2V8": 35.0,
+   "GJ4": 18.0,
+   "G1V8": 56.0,
+   "B1V8": 38.0
+  },
+  "Academy of the Holy Names": {
+   "G1F8": 34.0,
+   "GJ4": 21.0,
+   "GJ8": 32.0,
+   "GL4": 28.0,
+   "G1V4": 19.0
+  },
+  "The Bolles School": {
+   "B4V8": 28.0,
+   "B3V8": 34.0,
+   "G1F4": 13.0,
+   "B1F8": 21.0,
+   "B2V8": 48.0,
+   "GJ4": 19.0,
+   "GL4": 33.0,
+   "G1V4": 43.0,
+   "B1V8": 50.0
+  },
+  "Treasure Coast Rowing Club": {
+   "G2-": 5.0,
+   "B1V4": 15.0
+  },
+  "Vero Beach Rowing": {
+   "B2-": 9.0,
+   "B1F4": 18.0,
+   "B2V4": 11.0,
+   "GJ4": 24.0,
+   "BJ4": 28.0,
+   "GL4": 19.0,
+   "BL4": 33.0,
+   "B1V4": 43.0
+  },
+  "Pensacola Rowing Club": {
+   "GJ4": 16.0,
+   "BJ4": 4.0,
+   "BL4": 19.0
+  },
+  "Our Lady of Lourdes Academy": {
+   "GJ8": 35.0
+  },
+  "Orlando City Boat Club": {
+   "G2-": 7.0,
+   "G1F4": 6.0,
+   "BJ4": 33.0,
+   "BJ8": 42.0
+  },
+  "Melbourne Rowing Club": {
+   "B1F4": 11.0,
+   "B1F8": 45.0,
+   "B2V4": 14.0,
+   "BJ8": 35.0,
+   "B1V4": 21.0
+  }
+ },
+ "scholastic": {
+  "Belen Jesuit Prep School": {
+   "B3V8": 60,
+   "B2F8": 37,
+   "B1F8": 60,
+   "B2V8": 75,
+   "B1V8": 100
+  },
+  "Berkeley Prep School": {
+   "B2-": 12.0,
+   "G1F4": 15.0,
+   "B1F4": 18.0,
+   "BJ4": 24.0,
+   "B1V8": 50.0
+  },
+  "Boone High School": {
+   "G2-": 10.0,
+   "G1F4": 24.0,
+   "BJ4": 19.0
+  },
+  "Winter Park High School": {
+   "G4V8": 50.0,
+   "G3V8": 60.0,
+   "B2-": 15.0,
+   "B2F8": 93.0,
+   "B1F8": 52.0,
+   "G2V8": 75.0,
+   "BJ4": 21.0,
+   "BL8": 60.0,
+   "B1V4": 25.0,
+   "G1V8": 100.0,
+   "B1V8": 86.0
+  },
+  "Episcopal School of Jacksonville": {
+   "G3V8": 52.0,
+   "G2V8": 65.0,
+   "B2V8": 56.0,
+   "B1V8": 56.0
+  },
+  "Hillsborough High School": {
+   "GJ4": 18.0,
+   "BJ4": 15.0,
+   "GL4": 24.0,
+   "BL4": 33.0,
+   "G1V4": 43.0,
+   "B1V4": 28.0
+  },
+  "Lake Brantley High School": {
+   "B2-": 13.0,
+   "G1F4": 21.0,
+   "G2V4": 30.0,
+   "BJ4": 18.0,
+   "BL8": 52.0,
+   "G1V4": 37.0
+  },
+  "NSU University School": {
+   "G2-": 15.0,
+   "G1F4": 13.0,
+   "B1F4": 15.0,
+   "B2V4": 26.0,
+   "BJ4": 33.0,
+   "BJ8": 65.0,
+   "B1V4": 37.0
+  },
+  "Edgewater High School": {
+   "G1F4": 11.0,
+   "B1F4": 24.0,
+   "B2V4": 50.0,
+   "GJ4": 21.0,
+   "BL4": 28.0,
+   "B1V4": 50.0
+  },
+  "Pine Crest School": {
+   "B2-": 9.0,
+   "G1F4": 28.0,
+   "B1F4": 28.0,
+   "B1F8": 45.0,
+   "GJ4": 38.0,
+   "BJ4": 38.0,
+   "BJ8": 75.0,
+   "GL4": 28.0,
+   "BL4": 38.0,
+   "G1V8": 86.0
+  },
+  "Plant High School": {
+   "G1F4": 9.0,
+   "G1F8": 52.0,
+   "GJ4": 16.0,
+   "G1V8": 74.0,
+   "B1V8": 64.0
+  },
+  "Ransom Everglades School": {
+   "B2-": 8.0,
+   "G1F4": 19.0,
+   "GJ4": 19.0,
+   "BJ4": 28.0,
+   "BJ8": 56.0
+  },
+  "Sebastian River High School": {
+   "G2-": 12.0
+  },
+  "St. Thomas Aquinas High School": {
+   "G2-": 13.0,
+   "B1F4": 13.0,
+   "B2V4": 23.0,
+   "GJ4": 33.0,
+   "BJ4": 16.0,
+   "GJ8": 75.0,
+   "G1V4": 25.0,
+   "B1V4": 43.0
+  },
+  "Tampa Catholic High School": {
+   "B2-": 7.0,
+   "BJ4": 13.0,
+   "G1V4": 23.0
+  },
+  "Tampa Prep School": {
+   "B2-": 10.0,
+   "G1F4": 10.0,
+   "B1F4": 21.0,
+   "B2V4": 17.0,
+   "GJ4": 15.0,
+   "BL4": 24.0,
+   "G1V4": 32.0,
+   "B1V4": 32.0
+  },
+  "Academy of the Holy Names": {
+   "G1F8": 60.0,
+   "GJ4": 28.0,
+   "GJ8": 56.0,
+   "GL4": 33.0,
+   "G1V4": 28.0
+  },
+  "The Bolles School": {
+   "B4V8": 50.0,
+   "B3V8": 52.0,
+   "G1F4": 18.0,
+   "B1F8": 39.0,
+   "B2V8": 65.0,
+   "GJ4": 24.0,
+   "GL4": 38.0,
+   "G1V4": 50.0,
+   "B1V8": 74.0
+  },
+  "Our Lady of Lourdes Academy": {
+   "GJ8": 65.0
+  }
+ },
+ "layout": {
+  "overall": {
+   "G4V8": [
+    "Sarasota Crew",
+    "Orlando Area Rowing Society",
+    "Winter Park High School",
+    "Sarasota Crew"
+   ],
+   "B4V8": [
+    "Orlando Area Rowing Society",
+    "Orlando Area Rowing Society",
+    "Sarasota Crew",
+    "Sarasota Crew",
+    "The Bolles School"
+   ],
+   "G3V8": [
+    "Orlando Area Rowing Society",
+    "Sarasota Crew",
+    "Winter Park High School",
+    "Team Tampa Rowing",
+    "Episcopal School of Jacksonville"
+   ],
+   "B3V8": [
+    "Orlando Area Rowing Society",
+    "Belen Jesuit Prep School",
+    "Sarasota Crew",
+    "Space Coast Crew",
+    "The Bolles School"
+   ],
+   "G2-": [
+    "Cape Coral Rowing Club",
+    "First Coast Rowing Club",
+    "ROCCS",
+    "Lake County Rowing Association",
+    "NSU University School",
+    "Halifax Rowing Association",
+    "Orlando City Boat Club",
+    "Team Tampa Rowing",
+    "Treasure Coast Rowing Club",
+    "South Orlando Rowing Association",
+    "St. Thomas Aquinas High School",
+    "Sebastian River High School",
+    "Boone High School"
+   ],
+   "B2-": [
+    "Miami Rowing Club",
+    "Winter Park High School",
+    "Lake Brantley High School",
+    "Team Tampa Rowing",
+    "Vero Beach Rowing",
+    "Berkeley Prep School",
+    "Capital City Rowing",
+    "Tampa Prep School",
+    "Pine Crest School",
+    "Ransom Everglades School",
+    "North Palm Beach Rowing Club",
+    "Tampa Catholic High School",
+    "Palm Beach Crew"
+   ],
+   "G2F8": [
+    "Sarasota Crew",
+    "Team Tampa Rowing",
+    "Sarasota Crew",
+    "Orlando Area Rowing Society"
+   ],
+   "B2F8": [
+    "Sarasota Crew",
+    "Sarasota Crew",
+    "Winter Park High School",
+    "Orlando Area Rowing Society",
+    "Team Tampa Rowing",
+    "Orlando Area Rowing Society",
+    "Winter Park High School",
+    "Belen Jesuit Prep School"
+   ],
+   "G1F4": [
+    "Pine Crest School",
+    "Miami Beach Rowing Club",
+    "Boone High School",
+    "ROCCS",
+    "Lake Brantley High School",
+    "The Bolles School",
+    "Miami Beach Rowing Club",
+    "Lake County Rowing Association",
+    "Berkeley Prep School",
+    "NSU University School",
+    "Ransom Everglades School",
+    "Orlando City Boat Club",
+    "Edgewater High School",
+    "Tampa Prep School",
+    "Orlando Area Rowing Society",
+    "Plant High School",
+    "Ransom Everglades School"
+   ],
+   "B1F4": [
+    "North Palm Beach Rowing Club",
+    "Gainesville Area Rowing",
+    "Pine Crest School",
+    "Vero Beach Rowing",
+    "Miami Beach Rowing Club",
+    "ROCCS",
+    "Miami Rowing Club",
+    "Melbourne Rowing Club",
+    "Edgewater High School",
+    "Sebastian River Rowing",
+    "Capital City Rowing",
+    "Tampa Prep School",
+    "Berkeley Prep School",
+    "Cape Coral Rowing Club",
+    "Gainesville Area Rowing",
+    "NSU University School",
+    "St. Thomas Aquinas High School",
+    "Team Tampa Rowing"
+   ],
+   "G1F8": [
+    "Miami Rowing Club",
+    "Orlando Area Rowing Society",
+    "Sarasota Crew",
+    "Team Tampa Rowing",
+    "Academy of the Holy Names",
+    "Plant High School"
+   ],
+   "B1F8": [
+    "Sarasota Crew",
+    "Belen Jesuit Prep School",
+    "Melbourne Rowing Club",
+    "Orlando Area Rowing Society",
+    "Team Tampa Rowing",
+    "Winter Park High School",
+    "Miami Rowing Club",
+    "Pine Crest School",
+    "Miami Beach Rowing Club",
+    "The Bolles School",
+    "Space Coast Crew"
+   ],
+   "G2V4": [
+    "Gainesville Area Rowing",
+    "Gainesville Area Rowing",
+    "North Palm Beach Rowing Club",
+    "Lake Brantley High School"
+   ],
+   "B2V4": [
+    "Miami Beach Rowing Club",
+    "First Coast Rowing Club",
+    "Miami Rowing Club",
+    "Edgewater High School",
+    "NSU University School",
+    "Miami Rowing Club",
+    "Melbourne Rowing Club",
+    "St. Thomas Aquinas High School",
+    "Capital City Rowing",
+    "Vero Beach Rowing",
+    "Edgewater High School",
+    "Tampa Prep School"
+   ],
+   "G2V8": [
+    "Winter Park High School",
+    "Sarasota Crew",
+    "Orlando Area Rowing Society",
+    "Episcopal School of Jacksonville",
+    "Team Tampa Rowing"
+   ],
+   "B2V8": [
+    "Belen Jesuit Prep School",
+    "Sarasota Crew",
+    "Orlando Area Rowing Society",
+    "The Bolles School",
+    "Space Coast Crew",
+    "Episcopal School of Jacksonville",
+    "Team Tampa Rowing"
+   ],
+   "GJ4": [
+    "South Orlando Rowing Association",
+    "Pine Crest School",
+    "St. Thomas Aquinas High School",
+    "Vero Beach Rowing",
+    "Academy of the Holy Names",
+    "The Bolles School",
+    "Team Tampa Rowing",
+    "Pensacola Rowing Club",
+    "Space Coast Crew",
+    "Edgewater High School",
+    "Ransom Everglades School",
+    "Gainesville Area Rowing",
+    "Hillsborough High School",
+    "Plant High School",
+    "Tampa Prep School"
+   ],
+   "BJ4": [
+    "Pine Crest School",
+    "Orlando City Boat Club",
+    "Vero Beach Rowing",
+    "NSU University School",
+    "Ransom Everglades School",
+    "Berkeley Prep School",
+    "Winter Park High School",
+    "Lake County Rowing Association",
+    "Boone High School",
+    "North Palm Beach Rowing Club",
+    "Lake Brantley High School",
+    "Sebastian River Rowing",
+    "Cape Coral Rowing Club",
+    "St. Thomas Aquinas High School",
+    "Hillsborough High School",
+    "Pensacola Rowing Club",
+    "Orlando Area Rowing Society",
+    "Tampa Catholic High School"
+   ],
+   "GJ8": [
+    "Space Coast Crew",
+    "Miami Beach Rowing Club",
+    "Sebastian River Rowing",
+    "Lake County Rowing Association",
+    "Capital City Rowing",
+    "St. Thomas Aquinas High School",
+    "Our Lady of Lourdes Academy",
+    "Academy of the Holy Names"
+   ],
+   "BJ8": [
+    "Sarasota Crew",
+    "Miami Beach Rowing Club",
+    "Pine Crest School",
+    "NSU University School",
+    "Orlando City Boat Club",
+    "Ransom Everglades School",
+    "Melbourne Rowing Club"
+   ],
+   "GL4": [
+    "First Coast Rowing Club",
+    "The Bolles School",
+    "Academy of the Holy Names",
+    "Pine Crest School",
+    "Miami Beach Rowing Club",
+    "Vero Beach Rowing",
+    "Hillsborough High School"
+   ],
+   "BL4": [
+    "Pine Crest School",
+    "Vero Beach Rowing",
+    "Hillsborough High School",
+    "Edgewater High School",
+    "ROCCS",
+    "Pensacola Rowing Club",
+    "Tampa Prep School",
+    "Cape Coral Rowing Club",
+    "Halifax Rowing Association"
+   ],
+   "GL8": [],
+   "BL8": [
+    "Miami Rowing Club",
+    "Miami Beach Rowing Club",
+    "Winter Park High School",
+    "Lake Brantley High School",
+    "Orlando Area Rowing Society",
+    "Sarasota Crew"
+   ],
+   "G1V4": [
+    "North Palm Beach Rowing Club",
+    "The Bolles School",
+    "Gainesville Area Rowing",
+    "Miami Rowing Club",
+    "Miami Beach Rowing Club",
+    "Hillsborough High School",
+    "Lake Brantley High School",
+    "Tampa Prep School",
+    "Academy of the Holy Names",
+    "Halifax Rowing Association",
+    "St. Thomas Aquinas High School",
+    "Palm River Training Center",
+    "Tampa Catholic High School"
+   ],
+   "B1V4": [
+    "Gainesville Area Rowing",
+    "Vero Beach Rowing",
+    "Miami Beach Rowing Club",
+    "First Coast Rowing Club",
+    "Edgewater High School",
+    "Capital City Rowing",
+    "Miami Rowing Club",
+    "Melbourne Rowing Club",
+    "St. Thomas Aquinas High School",
+    "NSU University School",
+    "Treasure Coast Rowing Club",
+    "South Orlando Rowing Association",
+    "Tampa Prep School",
+    "Hillsborough High School",
+    "Cape Coral Rowing Club",
+    "Lake County Rowing Association",
+    "Palm River Training Center",
+    "Winter Park High School"
+   ],
+   "G1V8": [
+    "Winter Park High School",
+    "Space Coast Crew",
+    "Sarasota Crew",
+    "Orlando Area Rowing Society",
+    "Team Tampa Rowing",
+    "Pine Crest School",
+    "Plant High School",
+    "Capital City Rowing"
+   ],
+   "B1V8": [
+    "Belen Jesuit Prep School",
+    "Sarasota Crew",
+    "Orlando Area Rowing Society",
+    "Winter Park High School",
+    "Space Coast Crew",
+    "The Bolles School",
+    "Plant High School",
+    "Episcopal School of Jacksonville",
+    "Team Tampa Rowing",
+    "Halifax Rowing Association",
+    "North Palm Beach Rowing Club",
+    "Berkeley Prep School"
+   ]
+  },
+  "scholastic": {
+   "G4V8": [
+    "Winter Park High School"
+   ],
+   "B4V8": [
+    "The Bolles School"
+   ],
+   "G3V8": [
+    "Winter Park High School",
+    "Episcopal School of Jacksonville"
+   ],
+   "B3V8": [
+    "Belen Jesuit Prep School",
+    "The Bolles School"
+   ],
+   "G2-": [
+    "NSU University School",
+    "St. Thomas Aquinas High School",
+    "Sebastian River High School",
+    "Boone High School"
+   ],
+   "B2-": [
+    "Winter Park High School",
+    "Lake Brantley High School",
+    "Berkeley Prep School",
+    "Tampa Prep School",
+    "Pine Crest School",
+    "Ransom Everglades School",
+    "Tampa Catholic High School"
+   ],
+   "G2F8": [],
+   "B2F8": [
+    "Winter Park High School",
+    "Winter Park High School",
+    "Belen Jesuit Prep School"
+   ],
+   "G1F4": [
+    "Pine Crest School",
+    "Boone High School",
+    "Lake Brantley High School",
+    "The Bolles School",
+    "Berkeley Prep School",
+    "NSU University School",
+    "Ransom Everglades School",
+    "Edgewater High School",
+    "Tampa Prep School",
+    "Plant High School",
+    "Ransom Everglades School"
+   ],
+   "B1F4": [
+    "Pine Crest School",
+    "Edgewater High School",
+    "Tampa Prep School",
+    "Berkeley Prep School",
+    "NSU University School",
+    "St. Thomas Aquinas High School"
+   ],
+   "G1F8": [
+    "Academy of the Holy Names",
+    "Plant High School"
+   ],
+   "B1F8": [
+    "Belen Jesuit Prep School",
+    "Winter Park High School",
+    "Pine Crest School",
+    "The Bolles School"
+   ],
+   "G2V4": [
+    "Lake Brantley High School"
+   ],
+   "B2V4": [
+    "Edgewater High School",
+    "NSU University School",
+    "St. Thomas Aquinas High School",
+    "Edgewater High School",
+    "Tampa Prep School"
+   ],
+   "G2V8": [
+    "Winter Park High School",
+    "Episcopal School of Jacksonville"
+   ],
+   "B2V8": [
+    "Belen Jesuit Prep School",
+    "The Bolles School",
+    "Episcopal School of Jacksonville"
+   ],
+   "GJ4": [
+    "Pine Crest School",
+    "St. Thomas Aquinas High School",
+    "Academy of the Holy Names",
+    "The Bolles School",
+    "Edgewater High School",
+    "Ransom Everglades School",
+    "Hillsborough High School",
+    "Plant High School",
+    "Tampa Prep School"
+   ],
+   "BJ4": [
+    "Pine Crest School",
+    "NSU University School",
+    "Ransom Everglades School",
+    "Berkeley Prep School",
+    "Winter Park High School",
+    "Boone High School",
+    "Lake Brantley High School",
+    "St. Thomas Aquinas High School",
+    "Hillsborough High School",
+    "Tampa Catholic High School"
+   ],
+   "GJ8": [
+    "St. Thomas Aquinas High School",
+    "Our Lady of Lourdes Academy",
+    "Academy of the Holy Names"
+   ],
+   "BJ8": [
+    "Pine Crest School",
+    "NSU University School",
+    "Ransom Everglades School"
+   ],
+   "GL4": [
+    "The Bolles School",
+    "Academy of the Holy Names",
+    "Pine Crest School",
+    "Hillsborough High School"
+   ],
+   "BL4": [
+    "Pine Crest School",
+    "Hillsborough High School",
+    "Edgewater High School",
+    "Tampa Prep School"
+   ],
+   "GL8": [],
+   "BL8": [
+    "Winter Park High School",
+    "Lake Brantley High School"
+   ],
+   "G1V4": [
+    "The Bolles School",
+    "Hillsborough High School",
+    "Lake Brantley High School",
+    "Tampa Prep School",
+    "Academy of the Holy Names",
+    "St. Thomas Aquinas High School",
+    "Tampa Catholic High School"
+   ],
+   "B1V4": [
+    "Edgewater High School",
+    "St. Thomas Aquinas High School",
+    "NSU University School",
+    "Tampa Prep School",
+    "Hillsborough High School",
+    "Winter Park High School"
+   ],
+   "G1V8": [
+    "Winter Park High School",
+    "Pine Crest School",
+    "Plant High School"
+   ],
+   "B1V8": [
+    "Belen Jesuit Prep School",
+    "Winter Park High School",
+    "The Bolles School",
+    "Plant High School",
+    "Episcopal School of Jacksonville",
+    "Berkeley Prep School"
+   ]
+  }
+ },
+ "standings": {
+  "overall": {
+   "girls": {
+    "Crew Boosters of Winter Park": 257,
+    "Sarasota Crew": 241,
+    "Orlando Area Rowing Society, Inc.": 232,
+    "Team Tampa": 180,
+    "Space Coast Crew": 176,
+    "Miami Beach Watersports Center/Miami Beach Rowing Club": 138,
+    "Pine Crest School Crew": 135,
+    "The Academy of the Holy Names Rowing Club, Inc.": 115,
+    "The Bolles School": 108,
+    "Gainesville Area Rowing, Inc.": 103,
+    "Miami Rowing and Watersports Center, Inc.": 92,
+    "Plant High Rowing Association, Inc": 85,
+    "Capital City Rowing": 84,
+    "St. Thomas Aquinas High School Rowing": 84,
+    "Episcopal School of Jacksonville": 82,
+    "North Palm Beach Rowing Club": 73,
+    "Lake County Rowing Association": 69,
+    "Lake Brantley Rowing Association": 58,
+    "Sebastian River Rowing": 56,
+    "HHS Rowing Club (Hillsborough)": 52,
+    "First Coast Rowing Club": 51,
+    "Vero Beach Rowing, Inc": 43,
+    "South Orlando Rowing Association": 42,
+    "Lourdes Academy": 35,
+    "Tampa Preparatory School": 31,
+    "ROCCS, Rowing Organization Of Citrus County Students": 30,
+    "Halifax Rowing Association, Inc.": 25,
+    "Boone Crew/ Braves Rowing, Inc. (BRI)": 22,
+    "Ransom Everglades Crew": 20,
+    "NSU University School": 18,
+    "Orlando Rowing Association, Inc. - Edgewater H.S.": 18,
+    "Pensicola Rowing Club": 16,
+    "Cape Coral Rowing Club": 15,
+    "Palm River Training Center": 13,
+    "Orlando City Boat Club": 13,
+    "Tampa Catholic High School Crew": 11,
+    "Berkeley Preparatory School": 10,
+    "Treasure Coast Rowing Club, Inc.": 5,
+    "Sebastian River High School Crew": 2
+   },
+   "boys": {
+    "Sarasota Crew": 286,
+    "Belen Jesuit Prep School": 279,
+    "Orlando Area Rowing Society, Inc.": 240,
+    "Miami Beach Watersports Center/Miami Beach Rowing Club": 184,
+    "Crew Boosters of Winter Park": 176,
+    "The Bolles School": 160,
+    "Pine Crest School Crew": 158,
+    "Space Coast Crew": 155,
+    "Team Tampa": 135,
+    "Miami Rowing and Watersports Center, Inc.": 134,
+    "Vero Beach Rowing, Inc": 122,
+    "Melbourne Rowing Club": 115,
+    "NSU University School": 106,
+    "Orlando Rowing Association, Inc. - Edgewater H.S.": 82,
+    "Episcopal School of Jacksonville": 80,
+    "Gainesville Area Rowing, Inc.": 77,
+    "Orlando City Boat Club": 75,
+    "North Palm Beach Rowing Club": 74,
+    "Lake Brantley Rowing Association": 63,
+    "Ransom Everglades Crew": 63,
+    "Berkeley Preparatory School": 58,
+    "First Coast Rowing Club": 58,
+    "Capital City Rowing": 51,
+    "Halifax Rowing Association, Inc.": 49,
+    "Plant High Rowing Association, Inc": 46,
+    "HHS Rowing Club (Hillsborough)": 43,
+    "Tampa Preparatory School": 43,
+    "St. Thomas Aquinas High School Rowing": 40,
+    "Cape Coral Rowing Club": 36,
+    "ROCCS, Rowing Organization Of Citrus County Students": 34,
+    "Pensicola Rowing Club": 23,
+    "Lake County Rowing Association": 21,
+    "Sebastian River Rowing": 19,
+    "Boone Crew/ Braves Rowing, Inc. (BRI)": 15,
+    "Treasure Coast Rowing Club, Inc.": 15,
+    "South Orlando Rowing Association": 13,
+    "Palm River Training Center": 4,
+    "Tampa Catholic High School Crew": 4,
+    "Palm Beach Crew": 1
+   },
+   "overall": {
+    "Sarasota Crew": 527,
+    "Orlando Area Rowing Society, Inc.": 472,
+    "Crew Boosters of Winter Park": 433,
+    "Space Coast Crew": 331,
+    "Miami Beach Watersports Center/Miami Beach Rowing Club": 322,
+    "Team Tampa": 315,
+    "Pine Crest School Crew": 293,
+    "Belen Jesuit Prep School": 279,
+    "The Bolles School": 268,
+    "Miami Rowing and Watersports Center, Inc.": 226,
+    "Gainesville Area Rowing, Inc.": 180,
+    "Vero Beach Rowing, Inc": 165,
+    "Episcopal School of Jacksonville": 162,
+    "North Palm Beach Rowing Club": 147,
+    "Capital City Rowing": 135,
+    "Plant High Rowing Association, Inc": 131,
+    "NSU University School": 124,
+    "St. Thomas Aquinas High School Rowing": 124,
+    "Lake Brantley Rowing Association": 121,
+    "The Academy of the Holy Names Rowing Club, Inc.": 115,
+    "Melbourne Rowing Club": 115,
+    "First Coast Rowing Club": 109,
+    "Orlando Rowing Association, Inc. - Edgewater H.S.": 100,
+    "HHS Rowing Club (Hillsborough)": 95,
+    "Lake County Rowing Association": 90,
+    "Orlando City Boat Club": 88,
+    "Ransom Everglades Crew": 83,
+    "Sebastian River Rowing": 75,
+    "Halifax Rowing Association, Inc.": 74,
+    "Tampa Preparatory School": 74,
+    "Berkeley Preparatory School": 68,
+    "ROCCS, Rowing Organization Of Citrus County Students": 64,
+    "South Orlando Rowing Association": 55,
+    "Cape Coral Rowing Club": 51,
+    "Pensicola Rowing Club": 39,
+    "Boone Crew/ Braves Rowing, Inc. (BRI)": 37,
+    "Lourdes Academy": 35,
+    "Treasure Coast Rowing Club, Inc.": 20,
+    "Palm River Training Center": 17,
+    "Tampa Catholic High School Crew": 15,
+    "Sebastian River High School Crew": 2,
+    "Palm Beach Crew": 1
+   }
+  },
+  "scholastic": {
+   "girls": {
+    "Crew Boosters of Winter Park": 235,
+    "Pine Crest School Crew": 152,
+    "The Academy of the Holy Names Rowing Club, Inc.": 149,
+    "Plant High Rowing Association, Inc": 142,
+    "St. Thomas Aquinas High School Rowing": 133,
+    "Episcopal School of Jacksonville": 117,
+    "The Bolles School": 112,
+    "Lake Brantley Rowing Association": 88,
+    "HHS Rowing Club (Hillsborough)": 85,
+    "Lourdes Academy": 65,
+    "Tampa Preparatory School": 57,
+    "Ransom Everglades Crew": 38,
+    "Boone Crew/ Braves Rowing, Inc. (BRI)": 34,
+    "Orlando Rowing Association, Inc. - Edgewater H.S.": 32,
+    "NSU University School": 28,
+    "Tampa Catholic High School Crew": 23,
+    "Berkeley Preparatory School": 15,
+    "Sebastian River High School Crew": 12
+   },
+   "boys": {
+    "Belen Jesuit Prep School": 235,
+    "Crew Boosters of Winter Park": 198,
+    "The Bolles School": 191,
+    "Pine Crest School Crew": 158,
+    "NSU University School": 135,
+    "Episcopal School of Jacksonville": 112,
+    "Orlando Rowing Association, Inc. - Edgewater H.S.": 108,
+    "Berkeley Preparatory School": 92,
+    "Ransom Everglades Crew": 92,
+    "Lake Brantley Rowing Association": 83,
+    "St. Thomas Aquinas High School Rowing": 82,
+    "Tampa Preparatory School": 77,
+    "HHS Rowing Club (Hillsborough)": 76,
+    "Plant High Rowing Association, Inc": 64,
+    "Tampa Catholic High School Crew": 20,
+    "Boone Crew/ Braves Rowing, Inc. (BRI)": 19
+   },
+   "overall": {
+    "Crew Boosters of Winter Park": 433,
+    "Pine Crest School Crew": 310,
+    "The Bolles School": 303,
+    "Belen Jesuit Prep School": 235,
+    "Episcopal School of Jacksonville": 229,
+    "St. Thomas Aquinas High School Rowing": 215,
+    "Plant High Rowing Association, Inc": 206,
+    "Lake Brantley Rowing Association": 171,
+    "NSU University School": 163,
+    "HHS Rowing Club (Hillsborough)": 161,
+    "The Academy of the Holy Names Rowing Club, Inc.": 149,
+    "Orlando Rowing Association, Inc. - Edgewater H.S.": 140,
+    "Tampa Preparatory School": 134,
+    "Ransom Everglades Crew": 130,
+    "Berkeley Preparatory School": 107,
+    "Lourdes Academy": 65,
+    "Boone Crew/ Braves Rowing, Inc. (BRI)": 53,
+    "Tampa Catholic High School Crew": 43,
+    "Sebastian River High School Crew": 12
+   }
+  }
+ }
+}
