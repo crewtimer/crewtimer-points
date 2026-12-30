@@ -34,10 +34,12 @@ interface TrophyDefinition {
 const trophyDefinitions: TrophyDefinition[] = [
   { name: 'Winner of the K1 500 U16 (Juvenile)Women -Francine Fox Award', firstValidYear: 0, lastValidYear: 0 },
   { name: 'Winner of the K1 500 U18 (Junior)Women -Mimi LeBeau Memorial Award', firstValidYear: 0, lastValidYear: 0 },
-  { name: 'Winner of the C1 200 U18 (Junior)Men -Andy Toro Award', firstValidYear: 0, lastValidYear: 0 },
+  { name: 'Winner of the C1 200 U18 (Junior)Men -Andy Toro Award', firstValidYear: 0, lastValidYear: 2025 },
+  { name: 'Winner of the C1 500 U18 (Junior)Men -Andy Toro Award', firstValidYear: 2026, lastValidYear: 0 },
   { name: 'Winner of the K1 1000 U18 (Junior)Men -Greg Barton Award', firstValidYear: 0, lastValidYear: 0 },
   { name: 'Winner of the K1 1000 Senior Men -Donald Dodge Memorial Award', firstValidYear: 0, lastValidYear: 0 },
-  { name: 'Winner of the K2 500 Senior Men-Eugene & Henry Krawczyk Award', firstValidYear: 0, lastValidYear: 0 }, // Note, rules has a typo and lists 200m instead of 500m
+  { name: 'Winner of the K2 500 Senior Men-Eugene & Henry Krawczyk Award', firstValidYear: 0, lastValidYear: 2025 }, // Note, rules has a typo and lists 200m instead of 500m
+  { name: 'Winner of the K2 200 Senior Men-Eugene & Henry Krawczyk Award', firstValidYear: 2026, lastValidYear: 0 }, // Note, rules has a typo and lists 200m instead of 500m
   { name: 'Winner of the K2 1000 Senior Men -Beachem & Van Dyke Award', firstValidYear: 0, lastValidYear: 2024 },
   { name: 'Winner of the K2 1000 Senior Men -The Barton Bellingham Award', firstValidYear: 2025, lastValidYear: 0 },
   {
@@ -52,11 +54,17 @@ const trophyDefinitions: TrophyDefinition[] = [
     lastValidYear: 0,
   },
   { name: 'Winner of the C1 5000 Senior Men -Frank Havens Award', firstValidYear: 0, lastValidYear: 0 },
+  { name: 'Individual with the most Para points -Debbie Page Award', firstValidYear: 2025, lastValidYear: 0 },
+
   // Award20.53.Burgee Awards at  National  Championships
-  { name: 'Winner of the C1 500 U16(Juvenile)Women -Nancy Kalafus Award', firstValidYear: 0, lastValidYear: 0 },
-  { name: 'Winner of the C1 500 U18(Junior)Women -Debby Smith Page Award', firstValidYear: 0, lastValidYear: 2025 },
-  { name: 'Winner of the C1 1000 Senior Men -Jim Terrell Award', firstValidYear: 0, lastValidYear: 0 },
-  { name: 'Individual with the most Para points -Debbie Page Trophy', firstValidYear: 2025, lastValidYear: 0 },
+  { name: 'Winner of the C1 500 U16(Juvenile)Women -Nancy Kalafus Burgee', firstValidYear: 0, lastValidYear: 0 },
+  {
+    name: 'Winner of the C1 500 U18(Junior)Women -Debby Smith Page Burgee',
+    firstValidYear: 0,
+    lastValidYear: 0,
+  },
+  { name: 'Winner of the C1 1000 Senior Men -Jim Terrell Burgee', firstValidYear: 0, lastValidYear: 2025 },
+  { name: 'Winner of the C1 500 Senior Men -Jim Terrell Burgee', firstValidYear: 2026, lastValidYear: 0 },
 ];
 
 const Trophies: { [key: string]: TrophyDefinition } = {
