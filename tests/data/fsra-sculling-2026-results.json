@@ -1,0 +1,6747 @@
+{
+ "regattaInfo": {
+  "Name": "FSRA Sculling Championship 2026",
+  "Date": "2026-01-01",
+  "json": ""
+ },
+ "results": [
+  {
+   "Event": "Boys 1st Varsity 4X Heat 1",
+   "EventNum": "26a-A",
+   "entries": [
+    {
+     "Crew": "Belen Jesuit Prep School",
+     "CrewAbbrev": "BJPS",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club",
+     "CrewAbbrev": "MBRC",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gainesville Area Rowing",
+     "CrewAbbrev": "GAR",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Plant High School",
+     "CrewAbbrev": "PHS",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Halifax Rowing Association",
+     "CrewAbbrev": "HRA",
+     "Place": 7,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys 1st Varsity 4X Heat 2",
+   "EventNum": "26b-B",
+   "entries": [
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society",
+     "CrewAbbrev": "OARS",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Vero Beach Rowing",
+     "CrewAbbrev": "VBR",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "The Bolles School",
+     "CrewAbbrev": "TBS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "First Coast Rowing Club",
+     "CrewAbbrev": "FCRC",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "NSU University School",
+     "CrewAbbrev": "NUS",
+     "Place": 7,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls 1st Varsity 4X Heat 1",
+   "EventNum": "25a-C",
+   "entries": [
+    {
+     "Crew": "The Bolles School",
+     "CrewAbbrev": "TBS",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club",
+     "CrewAbbrev": "MBRC",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Treasure Coast Rowing Club",
+     "CrewAbbrev": "TCRC",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Plant High School",
+     "CrewAbbrev": "PHS",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Hillsborough High School",
+     "CrewAbbrev": "HHS",
+     "Place": 0,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls 1st Varsity 4X Heat 2",
+   "EventNum": "25b-D",
+   "entries": [
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "North Palm Beach Rowing Club",
+     "CrewAbbrev": "NPBRC",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society",
+     "CrewAbbrev": "OARS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gainesville Area Rowing",
+     "CrewAbbrev": "GAR",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sebastian River High School",
+     "CrewAbbrev": "SRHS",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "St. Thomas Aquinas High School",
+     "CrewAbbrev": "STAHS",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Manatee County Youth Rowing",
+     "CrewAbbrev": "MCYR",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Berkeley Prep School",
+     "CrewAbbrev": "BPS",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys 1st Varsity 2X Heat 1",
+   "EventNum": "24a-E",
+   "entries": [
+    {
+     "Crew": "Miami Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "NSU University School A",
+     "CrewAbbrev": "NUSA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society",
+     "CrewAbbrev": "OARS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Berkeley Prep School",
+     "CrewAbbrev": "BPS",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Space Coast Crew B",
+     "CrewAbbrev": "SCCB",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Tampa Prep School",
+     "CrewAbbrev": "TPS",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Hillsborough High School B",
+     "CrewAbbrev": "HHSB",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys 1st Varsity 2X Heat 2",
+   "EventNum": "24b-F",
+   "entries": [
+    {
+     "Crew": "Space Coast Crew A",
+     "CrewAbbrev": "SCCA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Vero Beach Rowing",
+     "CrewAbbrev": "VBR",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Treasure Coast Rowing Club",
+     "CrewAbbrev": "TCRC",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Edgewater High School",
+     "CrewAbbrev": "EHS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Ransom Everglades School",
+     "CrewAbbrev": "RES",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Tampa Catholic High School",
+     "CrewAbbrev": "TCHS",
+     "Place": 7,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys 1st Varsity 2X Heat 3",
+   "EventNum": "24c-G",
+   "entries": [
+    {
+     "Crew": "South Orlando Rowing Association",
+     "CrewAbbrev": "SORA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Manatee County Youth Rowing",
+     "CrewAbbrev": "MCYR",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Belen Jesuit Prep School",
+     "CrewAbbrev": "BJPS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "The Bolles School",
+     "CrewAbbrev": "TBS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Hillsborough High School A",
+     "CrewAbbrev": "HHSA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Lake County Rowing Association",
+     "CrewAbbrev": "LCRA",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club",
+     "CrewAbbrev": "OCBC",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls 1st Varsity 2X Heat 1",
+   "EventNum": "23a-H",
+   "entries": [
+    {
+     "Crew": "Miami Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Manatee County Youth Rowing",
+     "CrewAbbrev": "MCYR",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "NSU University School",
+     "CrewAbbrev": "NUS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Halifax Rowing Association",
+     "CrewAbbrev": "HRA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Tampa Catholic High School",
+     "CrewAbbrev": "TCHS",
+     "Place": 7,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls 1st Varsity 2X Heat 2",
+   "EventNum": "23b-I",
+   "entries": [
+    {
+     "Crew": "Seminole High School",
+     "CrewAbbrev": "SHS",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "The Bolles School",
+     "CrewAbbrev": "TBS",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Cape Coral Rowing Club",
+     "CrewAbbrev": "CCRC",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami RowHouse",
+     "CrewAbbrev": "MR",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Our Lady of Lourdes Academy",
+     "CrewAbbrev": "OLoLA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Tampa Prep School A",
+     "CrewAbbrev": "TPSA",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Plant High School",
+     "CrewAbbrev": "PHS",
+     "Place": 0,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys 1st Varsity 1X Heat 1",
+   "EventNum": "22a-J",
+   "entries": [
+    {
+     "Crew": "Treasure Coast Rowing Club A",
+     "CrewAbbrev": "TCRCA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Treasure Coast Rowing Club B",
+     "CrewAbbrev": "TCRCB",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Space Coast Crew A",
+     "CrewAbbrev": "SCCA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Space Coast Crew B",
+     "CrewAbbrev": "SCCB",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 5,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys 1st Varsity 1X Heat 2",
+   "EventNum": "22b-K",
+   "entries": [
+    {
+     "Crew": "Miami Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Pine Crest School",
+     "CrewAbbrev": "PCS",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club",
+     "CrewAbbrev": "OCBC",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Scullers B",
+     "CrewAbbrev": "SSB",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Scullers A",
+     "CrewAbbrev": "SSA",
+     "Place": 6,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys 1st Varsity 1X Heat 3",
+   "EventNum": "22c-L",
+   "entries": [
+    {
+     "Crew": "Cape Coral Rowing Club",
+     "CrewAbbrev": "CCRC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gainesville Area Rowing",
+     "CrewAbbrev": "GAR",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Plant High School",
+     "CrewAbbrev": "PHS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Episcopal School of Jacksonville B",
+     "CrewAbbrev": "ESoJB",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Episcopal School of Jacksonville A",
+     "CrewAbbrev": "ESoJA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "NSU University School",
+     "CrewAbbrev": "NUS",
+     "Place": 6,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls 1st Varsity 1X Heat 1",
+   "EventNum": "21a-M",
+   "entries": [
+    {
+     "Crew": "Orlando City Boat Club",
+     "CrewAbbrev": "OCBC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Seminole County Area Rowing",
+     "CrewAbbrev": "SCAR",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Palm Beach Crew",
+     "CrewAbbrev": "PBC",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Edgewater High School",
+     "CrewAbbrev": "EHS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Palm River Training Center",
+     "CrewAbbrev": "PRTC",
+     "Place": 6,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls 1st Varsity 1X Heat 2",
+   "EventNum": "21b-N",
+   "entries": [
+    {
+     "Crew": "NSU University School",
+     "CrewAbbrev": "NUS",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Melbourne High School",
+     "CrewAbbrev": "MHS",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Tampa Catholic High School",
+     "CrewAbbrev": "TCHS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Berkeley Prep School",
+     "CrewAbbrev": "BPS",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Tampa Prep School",
+     "CrewAbbrev": "TPS",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 7,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys 2nd Varsity 4X Heat 1",
+   "EventNum": "20a-O",
+   "entries": [
+    {
+     "Crew": "Belen Jesuit Prep School A",
+     "CrewAbbrev": "BJPSA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club",
+     "CrewAbbrev": "MBRC",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society",
+     "CrewAbbrev": "OARS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "The Bolles School",
+     "CrewAbbrev": "TBS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 5,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys 2nd Varsity 4X Heat 2",
+   "EventNum": "20b-P",
+   "entries": [
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "First Coast Rowing Club",
+     "CrewAbbrev": "FCRC",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Plant High School",
+     "CrewAbbrev": "PHS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Belen Jesuit Prep School B",
+     "CrewAbbrev": "BJPSB",
+     "Place": 5,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls 2nd Varsity 4X Heat 1",
+   "EventNum": "19a-Q",
+   "entries": [
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gainesville Area Rowing A",
+     "CrewAbbrev": "GARA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gainesville Area Rowing B",
+     "CrewAbbrev": "GARB",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sebastian River High School",
+     "CrewAbbrev": "SRHS",
+     "Place": 5,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls 2nd Varsity 4X Heat 2",
+   "EventNum": "19b-R",
+   "entries": [
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society A",
+     "CrewAbbrev": "OARSA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Plant High School",
+     "CrewAbbrev": "PHS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "The Bolles School",
+     "CrewAbbrev": "TBS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society B",
+     "CrewAbbrev": "OARSB",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Treasure Coast Rowing Club",
+     "CrewAbbrev": "TCRC",
+     "Place": 6,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Lightweight 4X Heat 1",
+   "EventNum": "18a-S",
+   "entries": [
+    {
+     "Crew": "Miami Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "ROCCS",
+     "CrewAbbrev": "ROCCS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "The Bolles School",
+     "CrewAbbrev": "TBS",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Cape Coral Rowing Club",
+     "CrewAbbrev": "CCRC",
+     "Place": 6,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Lightweight 4X Heat 2",
+   "EventNum": "18b-T",
+   "entries": [
+    {
+     "Crew": "Vero Beach Rowing",
+     "CrewAbbrev": "VBR",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club A",
+     "CrewAbbrev": "MBRCA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club B",
+     "CrewAbbrev": "MBRCB",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Hillsborough High School",
+     "CrewAbbrev": "HHS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Halifax Rowing Association",
+     "CrewAbbrev": "HRA",
+     "Place": 6,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Lightweight 4X Race for Lanes",
+   "EventNum": "17a-U",
+   "entries": [
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "First Coast Rowing Club",
+     "CrewAbbrev": "FCRC",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club A",
+     "CrewAbbrev": "MBRCA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "St. Thomas Aquinas High School",
+     "CrewAbbrev": "STAHS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club B",
+     "CrewAbbrev": "MBRCB",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Our Lady of Lourdes Academy",
+     "CrewAbbrev": "OLoLA",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Lightweight 2X Heat 1",
+   "EventNum": "16a-V",
+   "entries": [
+    {
+     "Crew": "Orlando Area Rowing Society",
+     "CrewAbbrev": "OARS",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club A",
+     "CrewAbbrev": "MRCA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Scullers",
+     "CrewAbbrev": "SS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club B",
+     "CrewAbbrev": "MRCB",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Lake County Rowing Association",
+     "CrewAbbrev": "LCRA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Tampa Prep School",
+     "CrewAbbrev": "TPS",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 7,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Lightweight 2X Heat 2",
+   "EventNum": "16b-W",
+   "entries": [
+    {
+     "Crew": "Halifax Rowing Association",
+     "CrewAbbrev": "HRA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Palm River Training Center",
+     "CrewAbbrev": "PRTC",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Hillsborough High School A",
+     "CrewAbbrev": "HHSA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Edgewater High School",
+     "CrewAbbrev": "EHS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Hillsborough High School B",
+     "CrewAbbrev": "HHSB",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Ransom Everglades School",
+     "CrewAbbrev": "RES",
+     "Place": 6,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Lightweight 2X Heat 3",
+   "EventNum": "16c-X",
+   "entries": [
+    {
+     "Crew": "Seminole County Area Rowing",
+     "CrewAbbrev": "SCAR",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Pensacola Rowing Club",
+     "CrewAbbrev": "PRC",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "NSU University School B",
+     "CrewAbbrev": "NUSB",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Cape Coral Rowing Club",
+     "CrewAbbrev": "CCRC",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 6,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Lightweight 2X Heat 1",
+   "EventNum": "15a-Y",
+   "entries": [
+    {
+     "Crew": "Halifax Rowing Association",
+     "CrewAbbrev": "HRA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club A",
+     "CrewAbbrev": "OCBCA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Space Coast Crew",
+     "CrewAbbrev": "SCC",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Episcopal School of Jacksonville",
+     "CrewAbbrev": "ESoJ",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Ransom Everglades School",
+     "CrewAbbrev": "RES",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "South Orlando Rowing Association B",
+     "CrewAbbrev": "SORAB",
+     "Place": 7,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Lightweight 2X Heat 2",
+   "EventNum": "15b-Z",
+   "entries": [
+    {
+     "Crew": "South Orlando Rowing Association A",
+     "CrewAbbrev": "SORAA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "The Bolles School",
+     "CrewAbbrev": "TBS",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Scullers",
+     "CrewAbbrev": "SS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Pensacola Rowing Club",
+     "CrewAbbrev": "PRC",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Vero Beach Rowing",
+     "CrewAbbrev": "VBR",
+     "Place": 7,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Lightweight 1X Heat 1",
+   "EventNum": "14a-A",
+   "entries": [
+    {
+     "Crew": "Lyman High School",
+     "CrewAbbrev": "LHS",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Tampa Prep School",
+     "CrewAbbrev": "TPS",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Manatee County Youth Rowing",
+     "CrewAbbrev": "MCYR",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Hillsborough High School",
+     "CrewAbbrev": "HHS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Ransom Everglades School B",
+     "CrewAbbrev": "RESB",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 6,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Lightweight 1X Heat 2",
+   "EventNum": "14b-B",
+   "entries": [
+    {
+     "Crew": "Orlando Area Rowing Society A",
+     "CrewAbbrev": "OARSA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society B",
+     "CrewAbbrev": "OARSB",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Vero Beach Rowing",
+     "CrewAbbrev": "VBR",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Pensacola Rowing Club",
+     "CrewAbbrev": "PRC",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 6,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Lightweight 1X Heat 3",
+   "EventNum": "14c-C",
+   "entries": [
+    {
+     "Crew": "Episcopal School of Jacksonville",
+     "CrewAbbrev": "ESoJ",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "South Orlando Rowing Association",
+     "CrewAbbrev": "SORA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club A",
+     "CrewAbbrev": "OCBCA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club B",
+     "CrewAbbrev": "OCBCB",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Ransom Everglades School A",
+     "CrewAbbrev": "RESA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Florida Rowing Center",
+     "CrewAbbrev": "FRC",
+     "Place": 6,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Lightweight 1X Heat 1",
+   "EventNum": "13a-D",
+   "entries": [
+    {
+     "Crew": "Lake County Rowing Association A",
+     "CrewAbbrev": "LCRAA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Space Coast Crew",
+     "CrewAbbrev": "SCC",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Seminole County Area Rowing",
+     "CrewAbbrev": "SCAR",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Cape Coral Rowing Club",
+     "CrewAbbrev": "CCRC",
+     "Place": 5,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Lightweight 1X Heat 2",
+   "EventNum": "13b-E",
+   "entries": [
+    {
+     "Crew": "Episcopal School of Jacksonville",
+     "CrewAbbrev": "ESoJ",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Lake County Rowing Association B",
+     "CrewAbbrev": "LCRAB",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Scullers",
+     "CrewAbbrev": "SS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club",
+     "CrewAbbrev": "MBRC",
+     "Place": 5,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Junior 4X Heat 1",
+   "EventNum": "12a-F",
+   "entries": [
+    {
+     "Crew": "Belen Jesuit Prep School",
+     "CrewAbbrev": "BJPS",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society A",
+     "CrewAbbrev": "OARSA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Boone High School",
+     "CrewAbbrev": "BHS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "The Bolles School",
+     "CrewAbbrev": "TBS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gainesville Area Rowing",
+     "CrewAbbrev": "GAR",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Lyman High School",
+     "CrewAbbrev": "LHS",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Melbourne Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 7,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Junior 4X Heat 2",
+   "EventNum": "12b-G",
+   "entries": [
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "NSU University School",
+     "CrewAbbrev": "NUS",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club",
+     "CrewAbbrev": "MBRC",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club B",
+     "CrewAbbrev": "MRCB",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gulliver Prep School",
+     "CrewAbbrev": "GPS",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Ransom Everglades School",
+     "CrewAbbrev": "RES",
+     "Place": 7,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Junior 4X Heat 3",
+   "EventNum": "12c-H",
+   "entries": [
+    {
+     "Crew": "Vero Beach Rowing",
+     "CrewAbbrev": "VBR",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club A",
+     "CrewAbbrev": "MRCA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society B",
+     "CrewAbbrev": "OARSB",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Pensacola Rowing Club",
+     "CrewAbbrev": "PRC",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Berkeley Prep School",
+     "CrewAbbrev": "BPS",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sebastian River Rowing",
+     "CrewAbbrev": "SRR",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Tampa Catholic High School",
+     "CrewAbbrev": "TCHS",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Junior 4X Heat 1",
+   "EventNum": "11a-I",
+   "entries": [
+    {
+     "Crew": "St. Thomas Aquinas High School A",
+     "CrewAbbrev": "STAHS",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Lake County Rowing Association A",
+     "CrewAbbrev": "LCRAA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Lake County Rowing Association B",
+     "CrewAbbrev": "LCRAB",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "St. Thomas Aquinas High School B",
+     "CrewAbbrev": "STAHS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Plant High School A",
+     "CrewAbbrev": "PHSA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gainesville Area Rowing",
+     "CrewAbbrev": "GAR",
+     "Place": 6,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Junior 4X Heat 2",
+   "EventNum": "11b-J",
+   "entries": [
+    {
+     "Crew": "Space Coast Crew",
+     "CrewAbbrev": "SCC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society B",
+     "CrewAbbrev": "OARSB",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing A",
+     "CrewAbbrev": "TTRA",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Hillsborough High School",
+     "CrewAbbrev": "HHS",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 6,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Junior 4X Heat 3",
+   "EventNum": "11c-K",
+   "entries": [
+    {
+     "Crew": "Orlando Area Rowing Society A",
+     "CrewAbbrev": "OARSA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Vero Beach Rowing",
+     "CrewAbbrev": "VBR",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "North Palm Beach Rowing Club",
+     "CrewAbbrev": "NPBRC",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Our Lady of Lourdes Academy",
+     "CrewAbbrev": "OLoLA",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing B",
+     "CrewAbbrev": "TTRB",
+     "Place": 5,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Junior 2X Heat 1",
+   "EventNum": "10a-L",
+   "entries": [
+    {
+     "Crew": "Melbourne High School",
+     "CrewAbbrev": "MHS",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Space Coast Crew B",
+     "CrewAbbrev": "SCCB",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "North Palm Beach Rowing Club",
+     "CrewAbbrev": "NPBRC",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Manatee County Youth Rowing",
+     "CrewAbbrev": "MCYR",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Palm Beach Crew",
+     "CrewAbbrev": "PBC",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "The Bolles School",
+     "CrewAbbrev": "TBS",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Plant High School",
+     "CrewAbbrev": "PHS",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Junior 2X Heat 2",
+   "EventNum": "10b-M",
+   "entries": [
+    {
+     "Crew": "Belen Jesuit Prep School A",
+     "CrewAbbrev": "BJPSA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club A",
+     "CrewAbbrev": "OCBCA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club",
+     "CrewAbbrev": "MBRC",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Ransom Everglades School A",
+     "CrewAbbrev": "RESA",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Space Coast Crew A",
+     "CrewAbbrev": "SCCA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Ransom Everglades School B",
+     "CrewAbbrev": "RESB",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Cape Coral Rowing Club",
+     "CrewAbbrev": "CCRC",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Hillsborough High School B",
+     "CrewAbbrev": "HHSB",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Junior 2X Heat 3",
+   "EventNum": "10c-N",
+   "entries": [
+    {
+     "Crew": "Orlando Area Rowing Society A",
+     "CrewAbbrev": "OARSA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Episcopal School of Jacksonville",
+     "CrewAbbrev": "ESoJ",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club B",
+     "CrewAbbrev": "OCBCB",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Belen Jesuit Prep School B",
+     "CrewAbbrev": "BJPSB",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "NSU University School A",
+     "CrewAbbrev": "NUSA",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Vero Beach Rowing",
+     "CrewAbbrev": "VBR",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Junior 2X Heat 4",
+   "EventNum": "10d-O",
+   "entries": [
+    {
+     "Crew": "Orlando Area Rowing Society B",
+     "CrewAbbrev": "OARSB",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Lake County Rowing Association",
+     "CrewAbbrev": "LCRA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Edgewater High School",
+     "CrewAbbrev": "EHS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Treasure Coast Rowing Club A",
+     "CrewAbbrev": "TCRCA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "NSU University School B",
+     "CrewAbbrev": "NUSB",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Treasure Coast Rowing Club B",
+     "CrewAbbrev": "TCRCB",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Hillsborough High School A",
+     "CrewAbbrev": "HHSA",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Junior 2X Heat 1",
+   "EventNum": "9a-P",
+   "entries": [
+    {
+     "Crew": "Miami Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club",
+     "CrewAbbrev": "MBRC",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "South Orlando Rowing Association A",
+     "CrewAbbrev": "SORAA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society A",
+     "CrewAbbrev": "OARSA",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Edgewater High School",
+     "CrewAbbrev": "EHS",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Tampa Prep School",
+     "CrewAbbrev": "TPS",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Academy of the Holy Names",
+     "CrewAbbrev": "AotHN",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Halifax Rowing Association",
+     "CrewAbbrev": "HRA",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Junior 2X Heat 2",
+   "EventNum": "9b-Q",
+   "entries": [
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Manatee County Youth Rowing",
+     "CrewAbbrev": "MCYR",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Scullers",
+     "CrewAbbrev": "SS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "South Orlando Rowing Association B",
+     "CrewAbbrev": "SORAB",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "ROCCS",
+     "CrewAbbrev": "ROCCS",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Ransom Everglades School A",
+     "CrewAbbrev": "RESA",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Junior 2X Heat 3",
+   "EventNum": "9c-R",
+   "entries": [
+    {
+     "Crew": "Episcopal School of Jacksonville",
+     "CrewAbbrev": "ESoJ",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Space Coast Crew",
+     "CrewAbbrev": "SCC",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society B",
+     "CrewAbbrev": "OARSB",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sebastian River Rowing",
+     "CrewAbbrev": "SRR",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "St. Thomas Aquinas High School",
+     "CrewAbbrev": "STAHS",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Ransom Everglades School B",
+     "CrewAbbrev": "RESB",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami RowHouse",
+     "CrewAbbrev": "MR",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Hillsborough High School",
+     "CrewAbbrev": "HHS",
+     "Place": 7,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Junior 1X Heat 1",
+   "EventNum": "8a-S",
+   "entries": [
+    {
+     "Crew": "Halifax Rowing Association",
+     "CrewAbbrev": "HRA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club B",
+     "CrewAbbrev": "OCBCB",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Treasure Coast Rowing Club B",
+     "CrewAbbrev": "TCRCB",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "South Orlando Rowing Association B",
+     "CrewAbbrev": "SORAB",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Space Coast Crew",
+     "CrewAbbrev": "SCC",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Scullers B",
+     "CrewAbbrev": "SSB",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "The Bolles School",
+     "CrewAbbrev": "TBS",
+     "Place": 7,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Junior 1X Heat 2",
+   "EventNum": "8b-T",
+   "entries": [
+    {
+     "Crew": "South Orlando Rowing Association A",
+     "CrewAbbrev": "SORAA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Manatee County Youth Rowing A",
+     "CrewAbbrev": "MCYRA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Berkeley Prep School",
+     "CrewAbbrev": "BPS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Belen Jesuit Prep School B",
+     "CrewAbbrev": "BJPSB",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Ransom Everglades School",
+     "CrewAbbrev": "RES",
+     "Place": 6,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Junior 1X Heat 3",
+   "EventNum": "8c-U",
+   "entries": [
+    {
+     "Crew": "Gulliver Prep School",
+     "CrewAbbrev": "GPS",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Berkeley Prep School A",
+     "CrewAbbrev": "BPSA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sebastian River High School",
+     "CrewAbbrev": "SRHS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Melbourne Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Scullers A",
+     "CrewAbbrev": "SSA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club B",
+     "CrewAbbrev": "MBRCB",
+     "Place": 6,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Junior 1X Heat 4",
+   "EventNum": "8d-V",
+   "entries": [
+    {
+     "Crew": "Treasure Coast Rowing Club A",
+     "CrewAbbrev": "TCRCA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Belen Jesuit Prep School A",
+     "CrewAbbrev": "BJPSA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club A",
+     "CrewAbbrev": "OCBCA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "North Palm Beach Rowing Club",
+     "CrewAbbrev": "NPBRC",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Manatee County Youth Rowing B",
+     "CrewAbbrev": "MCYRB",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 6,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Junior 1X Heat 1",
+   "EventNum": "7a-W",
+   "entries": [
+    {
+     "Crew": "South Orlando Rowing Association",
+     "CrewAbbrev": "SORA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "North Palm Beach Rowing Club",
+     "CrewAbbrev": "NPBRC",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club",
+     "CrewAbbrev": "MBRC",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "ROCCS",
+     "CrewAbbrev": "ROCCS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club A",
+     "CrewAbbrev": "OCBCA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gulliver Prep School",
+     "CrewAbbrev": "GPS",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 7,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Junior 1X Heat 2",
+   "EventNum": "7b-X",
+   "entries": [
+    {
+     "Crew": "Academy of the Holy Names",
+     "CrewAbbrev": "AotHN",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Episcopal School of Jacksonville",
+     "CrewAbbrev": "ESoJ",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Treasure Coast Rowing Club",
+     "CrewAbbrev": "TCRC",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Melbourne High School",
+     "CrewAbbrev": "MHS",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Boone High School",
+     "CrewAbbrev": "BHS",
+     "Place": 6,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Junior 1X Heat 3",
+   "EventNum": "7c-Y",
+   "entries": [
+    {
+     "Crew": "Miami Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Vero Beach Rowing",
+     "CrewAbbrev": "VBR",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Berkeley Prep School",
+     "CrewAbbrev": "BPS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Pensacola Rowing Club",
+     "CrewAbbrev": "PRC",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club B",
+     "CrewAbbrev": "OCBCB",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 0,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Freshman 4X Heat 1",
+   "EventNum": "6a-Z",
+   "entries": [
+    {
+     "Crew": "Belen Jesuit Prep School A",
+     "CrewAbbrev": "BJPSA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Cape Coral Rowing Club",
+     "CrewAbbrev": "CCRC",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Seminole County Area Rowing",
+     "CrewAbbrev": "SCAR",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "NSU University School",
+     "CrewAbbrev": "NUS",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Treasure Coast Rowing Club B",
+     "CrewAbbrev": "TCRCB",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Manatee County Youth Rowing",
+     "CrewAbbrev": "MCYR",
+     "Place": 7,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Freshman 4X Heat 2",
+   "EventNum": "6b-A",
+   "entries": [
+    {
+     "Crew": "Team Tampa Rowing A",
+     "CrewAbbrev": "TTRA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society A",
+     "CrewAbbrev": "OARSA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Vero Beach Rowing",
+     "CrewAbbrev": "VBR",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club A",
+     "CrewAbbrev": "MBRCA",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Melbourne Rowing Club B",
+     "CrewAbbrev": "MRCB",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing B",
+     "CrewAbbrev": "TTRB",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Freshman 4X Heat 3",
+   "EventNum": "6c-B",
+   "entries": [
+    {
+     "Crew": "Belen Jesuit Prep School B",
+     "CrewAbbrev": "BJPSB",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Treasure Coast Rowing Club A",
+     "CrewAbbrev": "TCRCA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sebastian River High School",
+     "CrewAbbrev": "SRHS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "The Bolles School",
+     "CrewAbbrev": "TBS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Melbourne Rowing Club A",
+     "CrewAbbrev": "MRCA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Plant High School",
+     "CrewAbbrev": "PHS",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society B",
+     "CrewAbbrev": "OARSB",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club B",
+     "CrewAbbrev": "MBRCB",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Freshman 4X Heat 1",
+   "EventNum": "5a-C",
+   "entries": [
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society A",
+     "CrewAbbrev": "OARSA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Treasure Coast Rowing Club",
+     "CrewAbbrev": "TCRC",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing B",
+     "CrewAbbrev": "TTRB",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society B",
+     "CrewAbbrev": "OARSB",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Hillsborough High School",
+     "CrewAbbrev": "HHS",
+     "Place": 7,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Freshman 4X Heat 2",
+   "EventNum": "5b-D",
+   "entries": [
+    {
+     "Crew": "Miami Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club A",
+     "CrewAbbrev": "MBRCA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Boone High School",
+     "CrewAbbrev": "BHS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "ROCCS",
+     "CrewAbbrev": "ROCCS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Plant High School A",
+     "CrewAbbrev": "PHSA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Plant High School B",
+     "CrewAbbrev": "PHSB",
+     "Place": 6,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Freshman 4X Heat 3",
+   "EventNum": "5c-E",
+   "entries": [
+    {
+     "Crew": "Team Tampa Rowing A",
+     "CrewAbbrev": "TTRA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Episcopal School of Jacksonville",
+     "CrewAbbrev": "ESoJ",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Space Coast Crew",
+     "CrewAbbrev": "SCC",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "The Bolles School",
+     "CrewAbbrev": "TBS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club B",
+     "CrewAbbrev": "MBRCB",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Ransom Everglades School",
+     "CrewAbbrev": "RES",
+     "Place": 6,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Freshman 2X Heat 1",
+   "EventNum": "4a-F",
+   "entries": [
+    {
+     "Crew": "Gainesville Area Rowing A",
+     "CrewAbbrev": "GARA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Melbourne High School",
+     "CrewAbbrev": "MHS",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Belen Jesuit Prep School B",
+     "CrewAbbrev": "BJPSB",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club B",
+     "CrewAbbrev": "MRCB",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Tampa Prep School",
+     "CrewAbbrev": "TPS",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing B",
+     "CrewAbbrev": "TTRB",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Ransom Everglades School",
+     "CrewAbbrev": "RES",
+     "Place": 7,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Freshman 2X Heat 2",
+   "EventNum": "4b-G",
+   "entries": [
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "ROCCS",
+     "CrewAbbrev": "ROCCS",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gulliver Prep School",
+     "CrewAbbrev": "GPS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club",
+     "CrewAbbrev": "MBRC",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Berkeley Prep School",
+     "CrewAbbrev": "BPS",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Edgewater High School",
+     "CrewAbbrev": "EHS",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing A",
+     "CrewAbbrev": "TTRA",
+     "Place": 7,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Freshman 2X Heat 3",
+   "EventNum": "4c-H",
+   "entries": [
+    {
+     "Crew": "North Palm Beach Rowing Club A",
+     "CrewAbbrev": "NPBRC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Manatee County Youth Rowing",
+     "CrewAbbrev": "MCYR",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "NSU University School A",
+     "CrewAbbrev": "NUSA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "North Palm Beach Rowing Club B",
+     "CrewAbbrev": "NPBRC",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Belen Jesuit Prep School A",
+     "CrewAbbrev": "BJPSA",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society A",
+     "CrewAbbrev": "OARSA",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Pensacola Rowing Club",
+     "CrewAbbrev": "PRC",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Freshman 2X Heat 4",
+   "EventNum": "4d-I",
+   "entries": [
+    {
+     "Crew": "Miami Rowing Club A",
+     "CrewAbbrev": "MRCA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society B",
+     "CrewAbbrev": "OARSB",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club",
+     "CrewAbbrev": "OCBC",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gainesville Area Rowing B",
+     "CrewAbbrev": "GARB",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Space Coast Crew",
+     "CrewAbbrev": "SCC",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Vero Beach Rowing",
+     "CrewAbbrev": "VBR",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "NSU University School B",
+     "CrewAbbrev": "NUSB",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Lake County Rowing Association",
+     "CrewAbbrev": "LCRA",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Freshman 2X Heat 1",
+   "EventNum": "3a-J",
+   "entries": [
+    {
+     "Crew": "NSU University School A",
+     "CrewAbbrev": "NUSA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Vero Beach Rowing",
+     "CrewAbbrev": "VBR",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Boone High School",
+     "CrewAbbrev": "BHS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society B",
+     "CrewAbbrev": "OARSB",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Hillsborough High School",
+     "CrewAbbrev": "HHS",
+     "Place": 6,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Freshman 2X Heat 2",
+   "EventNum": "3b-K",
+   "entries": [
+    {
+     "Crew": "Lake County Rowing Association",
+     "CrewAbbrev": "LCRA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club",
+     "CrewAbbrev": "OCBC",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Melbourne Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sebastian River Rowing",
+     "CrewAbbrev": "SRR",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Plant High School",
+     "CrewAbbrev": "PHS",
+     "Place": 7,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Freshman 2X Heat 3",
+   "EventNum": "3c-L",
+   "entries": [
+    {
+     "Crew": "Orlando Area Rowing Society A",
+     "CrewAbbrev": "OARSA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Treasure Coast Rowing Club",
+     "CrewAbbrev": "TCRC",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "The Bolles School",
+     "CrewAbbrev": "TBS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "NSU University School B",
+     "CrewAbbrev": "NUSB",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Berkeley Prep School",
+     "CrewAbbrev": "BPS",
+     "Place": 6,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Freshman 1X Heat 1",
+   "EventNum": "2a-M",
+   "entries": [
+    {
+     "Crew": "Orlando City Boat Club A",
+     "CrewAbbrev": "OCBCA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club",
+     "CrewAbbrev": "MBRC",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club B",
+     "CrewAbbrev": "OCBCB",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club A",
+     "CrewAbbrev": "MRCA",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club B",
+     "CrewAbbrev": "MRCB",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Manatee County Youth Rowing",
+     "CrewAbbrev": "MCYR",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Treasure Coast Rowing Club",
+     "CrewAbbrev": "TCRC",
+     "Place": 7,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Freshman 1X Heat 2",
+   "EventNum": "2b-N",
+   "entries": [
+    {
+     "Crew": "North Palm Beach Rowing Club",
+     "CrewAbbrev": "NPBRC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Episcopal School of Jacksonville",
+     "CrewAbbrev": "ESoJ",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Halifax Rowing Association",
+     "CrewAbbrev": "HRA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gainesville Area Rowing",
+     "CrewAbbrev": "GAR",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Boone High School",
+     "CrewAbbrev": "BHS",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society",
+     "CrewAbbrev": "OARS",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Scullers B",
+     "CrewAbbrev": "SSB",
+     "Place": 7,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Freshman 1X Heat 3",
+   "EventNum": "2c-O",
+   "entries": [
+    {
+     "Crew": "ROCCS",
+     "CrewAbbrev": "ROCCS",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Cape Coral Rowing Club A",
+     "CrewAbbrev": "CCRCA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Cape Coral Rowing Club B",
+     "CrewAbbrev": "CCRCB",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "South Orlando Rowing Association B",
+     "CrewAbbrev": "SORAB",
+     "Place": 6,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Freshman 1X Heat 4",
+   "EventNum": "2d-P",
+   "entries": [
+    {
+     "Crew": "Lake County Rowing Association",
+     "CrewAbbrev": "LCRA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "South Orlando Rowing Association A",
+     "CrewAbbrev": "SORAA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Scullers A",
+     "CrewAbbrev": "SSA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Plant High School A",
+     "CrewAbbrev": "PHSA",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Pensacola Rowing Club",
+     "CrewAbbrev": "PRC",
+     "Place": 0,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Plant High School B",
+     "CrewAbbrev": "PHSB",
+     "Place": 0,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Freshman 1X Heat 1",
+   "EventNum": "1a-Q",
+   "entries": [
+    {
+     "Crew": "South Orlando Rowing Association A",
+     "CrewAbbrev": "SORAA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Manatee County Youth Rowing",
+     "CrewAbbrev": "MCYR",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club B",
+     "CrewAbbrev": "MRCB",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Edgewater High School",
+     "CrewAbbrev": "EHS",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 6,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Freshman 1X Heat 2",
+   "EventNum": "1b-R",
+   "entries": [
+    {
+     "Crew": "First Coast Rowing Club",
+     "CrewAbbrev": "FCRC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Melbourne Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club A",
+     "CrewAbbrev": "MRCA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Tampa Prep School",
+     "CrewAbbrev": "TPS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Plant High School",
+     "CrewAbbrev": "PHS",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Pensacola Rowing Club",
+     "CrewAbbrev": "PRC",
+     "Place": 7,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Freshman 1X Heat 3",
+   "EventNum": "1c-S",
+   "entries": [
+    {
+     "Crew": "South Orlando Rowing Association B",
+     "CrewAbbrev": "SORAB",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "ROCCS",
+     "CrewAbbrev": "ROCCS",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Cape Coral Rowing Club",
+     "CrewAbbrev": "CCRC",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club A",
+     "CrewAbbrev": "OCBCA",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Lake County Rowing Association",
+     "CrewAbbrev": "LCRA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gainesville Area Rowing",
+     "CrewAbbrev": "GAR",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Lyman High School",
+     "CrewAbbrev": "LHS",
+     "Place": 0,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Junior 2X Semi-Final 1",
+   "EventNum": "10S1-T",
+   "entries": [
+    {
+     "Crew": "Melbourne High School",
+     "CrewAbbrev": "MHS",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club A",
+     "CrewAbbrev": "OCBCA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society A",
+     "CrewAbbrev": "OARSA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Ransom Everglades School A",
+     "CrewAbbrev": "RESA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Episcopal School of Jacksonville",
+     "CrewAbbrev": "ESoJ",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Space Coast Crew B",
+     "CrewAbbrev": "SCCB",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Edgewater High School",
+     "CrewAbbrev": "EHS",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Junior 2X Semi-Final 2",
+   "EventNum": "10S2-U",
+   "entries": [
+    {
+     "Crew": "Belen Jesuit Prep School A",
+     "CrewAbbrev": "BJPSA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society B",
+     "CrewAbbrev": "OARSB",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club",
+     "CrewAbbrev": "MBRC",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Lake County Rowing Association",
+     "CrewAbbrev": "LCRA",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club B",
+     "CrewAbbrev": "OCBCB",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "North Palm Beach Rowing Club",
+     "CrewAbbrev": "NPBRC",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Junior 1X Semi-Final 1",
+   "EventNum": "8S1-V",
+   "entries": [
+    {
+     "Crew": "Halifax Rowing Association",
+     "CrewAbbrev": "HRA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gulliver Prep School",
+     "CrewAbbrev": "GPS",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Manatee County Youth Rowing A",
+     "CrewAbbrev": "MCYRA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Belen Jesuit Prep School A",
+     "CrewAbbrev": "BJPSA",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sebastian River High School",
+     "CrewAbbrev": "SRHS",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Belen Jesuit Prep School B",
+     "CrewAbbrev": "BJPSB",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "North Palm Beach Rowing Club",
+     "CrewAbbrev": "NPBRC",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Treasure Coast Rowing Club B",
+     "CrewAbbrev": "TCRCB",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Junior 1X Semi-Final 2",
+   "EventNum": "8S2-W",
+   "entries": [
+    {
+     "Crew": "South Orlando Rowing Association A",
+     "CrewAbbrev": "SORAA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Treasure Coast Rowing Club A",
+     "CrewAbbrev": "TCRCA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Berkeley Prep School A",
+     "CrewAbbrev": "BPSA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club B",
+     "CrewAbbrev": "OCBCB",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club A",
+     "CrewAbbrev": "OCBCA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Berkeley Prep School B",
+     "CrewAbbrev": "BPSB",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "South Orlando Rowing Association B",
+     "CrewAbbrev": "SORAB",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Melbourne Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Freshman 2X Semi-Final 1",
+   "EventNum": "4S1-X",
+   "entries": [
+    {
+     "Crew": "North Palm Beach Rowing Club A",
+     "CrewAbbrev": "NPBRC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gainesville Area Rowing A",
+     "CrewAbbrev": "GARA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "ROCCS",
+     "CrewAbbrev": "ROCCS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "NSU University School A",
+     "CrewAbbrev": "NUSA",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society B",
+     "CrewAbbrev": "OARSB",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Belen Jesuit Prep School B",
+     "CrewAbbrev": "BJPSB",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gainesville Area Rowing B",
+     "CrewAbbrev": "GARB",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club",
+     "CrewAbbrev": "MBRC",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Freshman 2X Semi-Final 2",
+   "EventNum": "4S2-Y",
+   "entries": [
+    {
+     "Crew": "Manatee County Youth Rowing",
+     "CrewAbbrev": "MCYR",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Melbourne High School",
+     "CrewAbbrev": "MHS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club",
+     "CrewAbbrev": "OCBC",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club A",
+     "CrewAbbrev": "MRCA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gulliver Prep School",
+     "CrewAbbrev": "GPS",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club B",
+     "CrewAbbrev": "MRCB",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Freshman 1X Semi-Final 1",
+   "EventNum": "2S1-Z",
+   "entries": [
+    {
+     "Crew": "Orlando City Boat Club A",
+     "CrewAbbrev": "OCBCA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "South Orlando Rowing Association A",
+     "CrewAbbrev": "SORAA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "ROCCS",
+     "CrewAbbrev": "ROCCS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Episcopal School of Jacksonville",
+     "CrewAbbrev": "ESoJ",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club B",
+     "CrewAbbrev": "OCBCB",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gainesville Area Rowing",
+     "CrewAbbrev": "GAR",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Plant High School A",
+     "CrewAbbrev": "PHSA",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Freshman 1X Semi-Final 2",
+   "EventNum": "2S2-A",
+   "entries": [
+    {
+     "Crew": "North Palm Beach Rowing Club",
+     "CrewAbbrev": "NPBRC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Halifax Rowing Association",
+     "CrewAbbrev": "HRA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Cape Coral Rowing Club A",
+     "CrewAbbrev": "CCRCA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Lake County Rowing Association",
+     "CrewAbbrev": "LCRA",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club",
+     "CrewAbbrev": "MBRC",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Scullers A",
+     "CrewAbbrev": "SSA",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club A",
+     "CrewAbbrev": "MRCA",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls 1st Varsity 4X Final A",
+   "EventNum": "25FA-A",
+   "entries": [
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "North Palm Beach Rowing Club",
+     "CrewAbbrev": "NPBRC",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society",
+     "CrewAbbrev": "OARS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "The Bolles School",
+     "CrewAbbrev": "TBS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club",
+     "CrewAbbrev": "MBRC",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gainesville Area Rowing",
+     "CrewAbbrev": "GAR",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Treasure Coast Rowing Club",
+     "CrewAbbrev": "TCRC",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls 1st Varsity 4X Final B",
+   "EventNum": "25FB-B",
+   "entries": [
+    {
+     "Crew": "Sebastian River High School",
+     "CrewAbbrev": "SRHS",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Plant High School",
+     "CrewAbbrev": "PHS",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "St. Thomas Aquinas High School",
+     "CrewAbbrev": "STAHS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Manatee County Youth Rowing",
+     "CrewAbbrev": "MCYR",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Berkeley Prep School",
+     "CrewAbbrev": "BPS",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 6,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys 1st Varsity 4X Final A",
+   "EventNum": "26FA-C",
+   "entries": [
+    {
+     "Crew": "Belen Jesuit Prep School",
+     "CrewAbbrev": "BJPS",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Vero Beach Rowing",
+     "CrewAbbrev": "VBR",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club",
+     "CrewAbbrev": "MBRC",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gainesville Area Rowing",
+     "CrewAbbrev": "GAR",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society",
+     "CrewAbbrev": "OARS",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "The Bolles School",
+     "CrewAbbrev": "TBS",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys 1st Varsity 4X Final B",
+   "EventNum": "26FB-D",
+   "entries": [
+    {
+     "Crew": "First Coast Rowing Club",
+     "CrewAbbrev": "FCRC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "NSU University School",
+     "CrewAbbrev": "NUS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Plant High School",
+     "CrewAbbrev": "PHS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Halifax Rowing Association",
+     "CrewAbbrev": "HRA",
+     "Place": 6,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls 1st Varsity 2X Final A",
+   "EventNum": "23FA-E",
+   "entries": [
+    {
+     "Crew": "Miami Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "The Bolles School",
+     "CrewAbbrev": "TBS",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Seminole High School",
+     "CrewAbbrev": "SHS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Manatee County Youth Rowing",
+     "CrewAbbrev": "MCYR",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Cape Coral Rowing Club",
+     "CrewAbbrev": "CCRC",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami RowHouse",
+     "CrewAbbrev": "MR",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "NSU University School",
+     "CrewAbbrev": "NUS",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls 1st Varsity 2X Final B",
+   "EventNum": "23FB-F",
+   "entries": [
+    {
+     "Crew": "Our Lady of Lourdes Academy",
+     "CrewAbbrev": "OLoLA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Tampa Prep School A",
+     "CrewAbbrev": "TPSA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Halifax Rowing Association",
+     "CrewAbbrev": "HRA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Tampa Catholic High School",
+     "CrewAbbrev": "TCHS",
+     "Place": 0,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys 1st Varsity 2X Final A",
+   "EventNum": "24FA-G",
+   "entries": [
+    {
+     "Crew": "Miami Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Space Coast Crew A",
+     "CrewAbbrev": "SCCA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "South Orlando Rowing Association",
+     "CrewAbbrev": "SORA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Manatee County Youth Rowing",
+     "CrewAbbrev": "MCYR",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "NSU University School A",
+     "CrewAbbrev": "NUSA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Belen Jesuit Prep School",
+     "CrewAbbrev": "BJPS",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Vero Beach Rowing",
+     "CrewAbbrev": "VBR",
+     "Place": 8,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Treasure Coast Rowing Club",
+     "CrewAbbrev": "TCRC",
+     "Place": 9,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys 1st Varsity 2X Final B",
+   "EventNum": "24FB-H",
+   "entries": [
+    {
+     "Crew": "Orlando Area Rowing Society",
+     "CrewAbbrev": "OARS",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "The Bolles School",
+     "CrewAbbrev": "TBS",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Edgewater High School",
+     "CrewAbbrev": "EHS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Berkeley Prep School",
+     "CrewAbbrev": "BPS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Ransom Everglades School",
+     "CrewAbbrev": "RES",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Space Coast Crew B",
+     "CrewAbbrev": "SCCB",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Lake County Rowing Association",
+     "CrewAbbrev": "LCRA",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 8,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Hillsborough High School A",
+     "CrewAbbrev": "HHSA",
+     "Place": 9,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls 1st Varsity 1X Final A",
+   "EventNum": "21FA-I",
+   "entries": [
+    {
+     "Crew": "NSU University School",
+     "CrewAbbrev": "NUS",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club",
+     "CrewAbbrev": "OCBC",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Seminole County Area Rowing",
+     "CrewAbbrev": "SCAR",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Melbourne High School",
+     "CrewAbbrev": "MHS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Palm Beach Crew",
+     "CrewAbbrev": "PBC",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Edgewater High School",
+     "CrewAbbrev": "EHS",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Tampa Catholic High School",
+     "CrewAbbrev": "TCHS",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls 1st Varsity 1X Final B",
+   "EventNum": "21FB-J",
+   "entries": [
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Berkeley Prep School",
+     "CrewAbbrev": "BPS",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Tampa Prep School",
+     "CrewAbbrev": "TPS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Palm River Training Center",
+     "CrewAbbrev": "PRTC",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 5,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys 1st Varsity 1X Final A",
+   "EventNum": "22FA-K",
+   "entries": [
+    {
+     "Crew": "Miami Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Pine Crest School",
+     "CrewAbbrev": "PCS",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Treasure Coast Rowing Club B",
+     "CrewAbbrev": "TCRCB",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Treasure Coast Rowing Club A",
+     "CrewAbbrev": "TCRCA",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gainesville Area Rowing",
+     "CrewAbbrev": "GAR",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Space Coast Crew A",
+     "CrewAbbrev": "SCCA",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Plant High School",
+     "CrewAbbrev": "PHS",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Cape Coral Rowing Club",
+     "CrewAbbrev": "CCRC",
+     "Place": 8,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 9,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys 1st Varsity 1X Final B",
+   "EventNum": "22FB-L",
+   "entries": [
+    {
+     "Crew": "Episcopal School of Jacksonville B",
+     "CrewAbbrev": "ESoJB",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Space Coast Crew B",
+     "CrewAbbrev": "SCCB",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Episcopal School of Jacksonville A",
+     "CrewAbbrev": "ESoJA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "NSU University School",
+     "CrewAbbrev": "NUS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club",
+     "CrewAbbrev": "OCBC",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Scullers B",
+     "CrewAbbrev": "SSB",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Scullers A",
+     "CrewAbbrev": "SSA",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Junior 4X Final A",
+   "EventNum": "11FA-M",
+   "entries": [
+    {
+     "Crew": "Space Coast Crew",
+     "CrewAbbrev": "SCC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society A",
+     "CrewAbbrev": "OARSA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Vero Beach Rowing",
+     "CrewAbbrev": "VBR",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "St. Thomas Aquinas High School A",
+     "CrewAbbrev": "STAHS",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Lake County Rowing Association A",
+     "CrewAbbrev": "LCRAA",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Lake County Rowing Association B",
+     "CrewAbbrev": "LCRAB",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society B",
+     "CrewAbbrev": "OARSB",
+     "Place": 8,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "North Palm Beach Rowing Club",
+     "CrewAbbrev": "NPBRC",
+     "Place": 9,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Junior 4X Final B",
+   "EventNum": "11FB-N",
+   "entries": [
+    {
+     "Crew": "Team Tampa Rowing A",
+     "CrewAbbrev": "TTRA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Our Lady of Lourdes Academy",
+     "CrewAbbrev": "OLoLA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "St. Thomas Aquinas High School B",
+     "CrewAbbrev": "STAHS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Hillsborough High School",
+     "CrewAbbrev": "HHS",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Plant High School A",
+     "CrewAbbrev": "PHSA",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gainesville Area Rowing",
+     "CrewAbbrev": "GAR",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing B",
+     "CrewAbbrev": "TTRB",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Junior 4X Final A",
+   "EventNum": "12FA-O",
+   "entries": [
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Belen Jesuit Prep School",
+     "CrewAbbrev": "BJPS",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society A",
+     "CrewAbbrev": "OARSA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "NSU University School",
+     "CrewAbbrev": "NUS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Vero Beach Rowing",
+     "CrewAbbrev": "VBR",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society B",
+     "CrewAbbrev": "OARSB",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club A",
+     "CrewAbbrev": "MRCA",
+     "Place": 8,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Boone High School",
+     "CrewAbbrev": "BHS",
+     "Place": 9,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Junior 4X Final B",
+   "EventNum": "12FB-P",
+   "entries": [
+    {
+     "Crew": "Miami Beach Rowing Club",
+     "CrewAbbrev": "MBRC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club B",
+     "CrewAbbrev": "MRCB",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "The Bolles School",
+     "CrewAbbrev": "TBS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gainesville Area Rowing",
+     "CrewAbbrev": "GAR",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Pensacola Rowing Club",
+     "CrewAbbrev": "PRC",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gulliver Prep School",
+     "CrewAbbrev": "GPS",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Lyman High School",
+     "CrewAbbrev": "LHS",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sebastian River Rowing",
+     "CrewAbbrev": "SRR",
+     "Place": 8,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Berkeley Prep School",
+     "CrewAbbrev": "BPS",
+     "Place": 0,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Lightweight 2X Final A",
+   "EventNum": "15FA-Q",
+   "entries": [
+    {
+     "Crew": "Halifax Rowing Association",
+     "CrewAbbrev": "HRA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "The Bolles School",
+     "CrewAbbrev": "TBS",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "South Orlando Rowing Association A",
+     "CrewAbbrev": "SORAA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club A",
+     "CrewAbbrev": "OCBCA",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Scullers",
+     "CrewAbbrev": "SS",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Space Coast Crew",
+     "CrewAbbrev": "SCC",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Episcopal School of Jacksonville",
+     "CrewAbbrev": "ESoJ",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Lightweight 2X Final B",
+   "EventNum": "15FB-R",
+   "entries": [
+    {
+     "Crew": "Ransom Everglades School",
+     "CrewAbbrev": "RES",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Pensacola Rowing Club",
+     "CrewAbbrev": "PRC",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Vero Beach Rowing",
+     "CrewAbbrev": "VBR",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "South Orlando Rowing Association B",
+     "CrewAbbrev": "SORAB",
+     "Place": 6,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Lightweight 2X Final A",
+   "EventNum": "16FA-S",
+   "entries": [
+    {
+     "Crew": "Halifax Rowing Association",
+     "CrewAbbrev": "HRA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society",
+     "CrewAbbrev": "OARS",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club A",
+     "CrewAbbrev": "MRCA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Scullers",
+     "CrewAbbrev": "SS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Seminole County Area Rowing",
+     "CrewAbbrev": "SCAR",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Palm River Training Center",
+     "CrewAbbrev": "PRTC",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Hillsborough High School A",
+     "CrewAbbrev": "HHSA",
+     "Place": 8,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Pensacola Rowing Club",
+     "CrewAbbrev": "PRC",
+     "Place": 9,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Lightweight 2X Final B",
+   "EventNum": "16FB-T",
+   "entries": [
+    {
+     "Crew": "Miami Rowing Club B",
+     "CrewAbbrev": "MRCB",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Lake County Rowing Association",
+     "CrewAbbrev": "LCRA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "NSU University School B",
+     "CrewAbbrev": "NUSB",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Tampa Prep School",
+     "CrewAbbrev": "TPS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Cape Coral Rowing Club",
+     "CrewAbbrev": "CCRC",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Edgewater High School",
+     "CrewAbbrev": "EHS",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Ransom Everglades School",
+     "CrewAbbrev": "RES",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Hillsborough High School B",
+     "CrewAbbrev": "HHSB",
+     "Place": 8,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 9,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Freshman 4X Final A",
+   "EventNum": "5FA-U",
+   "entries": [
+    {
+     "Crew": "Miami Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing A",
+     "CrewAbbrev": "TTRA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club A",
+     "CrewAbbrev": "MBRCA",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Boone High School",
+     "CrewAbbrev": "BHS",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Episcopal School of Jacksonville",
+     "CrewAbbrev": "ESoJ",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society A",
+     "CrewAbbrev": "OARSA",
+     "Place": 8,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Space Coast Crew",
+     "CrewAbbrev": "SCC",
+     "Place": 9,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Freshman 4X Final B",
+   "EventNum": "5FB-V",
+   "entries": [
+    {
+     "Crew": "ROCCS",
+     "CrewAbbrev": "ROCCS",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing B",
+     "CrewAbbrev": "TTRB",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Treasure Coast Rowing Club",
+     "CrewAbbrev": "TCRC",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "The Bolles School",
+     "CrewAbbrev": "TBS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Plant High School A",
+     "CrewAbbrev": "PHSA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club B",
+     "CrewAbbrev": "MBRCB",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society B",
+     "CrewAbbrev": "OARSB",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Ransom Everglades School",
+     "CrewAbbrev": "RES",
+     "Place": 8,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Plant High School B",
+     "CrewAbbrev": "PHSB",
+     "Place": 9,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Freshman 4X Final A",
+   "EventNum": "6FA-W",
+   "entries": [
+    {
+     "Crew": "Belen Jesuit Prep School A",
+     "CrewAbbrev": "BJPSA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing A",
+     "CrewAbbrev": "TTRA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society A",
+     "CrewAbbrev": "OARSA",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Belen Jesuit Prep School B",
+     "CrewAbbrev": "BJPSB",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sebastian River High School",
+     "CrewAbbrev": "SRHS",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Treasure Coast Rowing Club A",
+     "CrewAbbrev": "TCRCA",
+     "Place": 8,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Cape Coral Rowing Club",
+     "CrewAbbrev": "CCRC",
+     "Place": 9,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Freshman 4X Final B",
+   "EventNum": "6FB-X",
+   "entries": [
+    {
+     "Crew": "Miami Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Vero Beach Rowing",
+     "CrewAbbrev": "VBR",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club A",
+     "CrewAbbrev": "MBRCA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "The Bolles School",
+     "CrewAbbrev": "TBS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Melbourne Rowing Club A",
+     "CrewAbbrev": "MRCA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Seminole County Area Rowing",
+     "CrewAbbrev": "SCAR",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "NSU University School",
+     "CrewAbbrev": "NUS",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Treasure Coast Rowing Club B",
+     "CrewAbbrev": "TCRCB",
+     "Place": 8,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Plant High School",
+     "CrewAbbrev": "PHS",
+     "Place": 0,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Junior 2X Final A",
+   "EventNum": "9FA-Y",
+   "entries": [
+    {
+     "Crew": "Miami Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club",
+     "CrewAbbrev": "MBRC",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "South Orlando Rowing Association A",
+     "CrewAbbrev": "SORAA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Episcopal School of Jacksonville",
+     "CrewAbbrev": "ESoJ",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Manatee County Youth Rowing",
+     "CrewAbbrev": "MCYR",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Space Coast Crew",
+     "CrewAbbrev": "SCC",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Scullers",
+     "CrewAbbrev": "SS",
+     "Place": 8,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society B",
+     "CrewAbbrev": "OARSB",
+     "Place": 9,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Junior 2X Final B",
+   "EventNum": "9FB-Z",
+   "entries": [
+    {
+     "Crew": "Orlando Area Rowing Society A",
+     "CrewAbbrev": "OARSA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "South Orlando Rowing Association B",
+     "CrewAbbrev": "SORAB",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sebastian River Rowing",
+     "CrewAbbrev": "SRR",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Edgewater High School",
+     "CrewAbbrev": "EHS",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "ROCCS",
+     "CrewAbbrev": "ROCCS",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Tampa Prep School",
+     "CrewAbbrev": "TPS",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "St. Thomas Aquinas High School",
+     "CrewAbbrev": "STAHS",
+     "Place": 8,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Ransom Everglades School B",
+     "CrewAbbrev": "RESB",
+     "Place": 9,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Junior 2X Final A",
+   "EventNum": "10FA-A",
+   "entries": [
+    {
+     "Crew": "Orlando City Boat Club A",
+     "CrewAbbrev": "OCBCA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Belen Jesuit Prep School A",
+     "CrewAbbrev": "BJPSA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Melbourne High School",
+     "CrewAbbrev": "MHS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society A",
+     "CrewAbbrev": "OARSA",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society B",
+     "CrewAbbrev": "OARSB",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club",
+     "CrewAbbrev": "MBRC",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Junior 2X Final B",
+   "EventNum": "10FB-B",
+   "entries": [
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Ransom Everglades School A",
+     "CrewAbbrev": "RESA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Episcopal School of Jacksonville",
+     "CrewAbbrev": "ESoJ",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Space Coast Crew B",
+     "CrewAbbrev": "SCCB",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Edgewater High School",
+     "CrewAbbrev": "EHS",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Lake County Rowing Association",
+     "CrewAbbrev": "LCRA",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club B",
+     "CrewAbbrev": "OCBCB",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "North Palm Beach Rowing Club",
+     "CrewAbbrev": "NPBRC",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Junior 1X Final A",
+   "EventNum": "7FA-C",
+   "entries": [
+    {
+     "Crew": "South Orlando Rowing Association",
+     "CrewAbbrev": "SORA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "North Palm Beach Rowing Club",
+     "CrewAbbrev": "NPBRC",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Episcopal School of Jacksonville",
+     "CrewAbbrev": "ESoJ",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club",
+     "CrewAbbrev": "MBRC",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Academy of the Holy Names",
+     "CrewAbbrev": "AotHN",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Vero Beach Rowing",
+     "CrewAbbrev": "VBR",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Treasure Coast Rowing Club",
+     "CrewAbbrev": "TCRC",
+     "Place": 8,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Berkeley Prep School",
+     "CrewAbbrev": "BPS",
+     "Place": 9,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Junior 1X Final B",
+   "EventNum": "7FB-D",
+   "entries": [
+    {
+     "Crew": "ROCCS",
+     "CrewAbbrev": "ROCCS",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club A",
+     "CrewAbbrev": "OCBCA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gulliver Prep School",
+     "CrewAbbrev": "GPS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Pensacola Rowing Club",
+     "CrewAbbrev": "PRC",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club B",
+     "CrewAbbrev": "OCBCB",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Melbourne High School",
+     "CrewAbbrev": "MHS",
+     "Place": 8,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Boone High School",
+     "CrewAbbrev": "BHS",
+     "Place": 9,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Junior 1X Final A",
+   "EventNum": "8FA-E",
+   "entries": [
+    {
+     "Crew": "Halifax Rowing Association",
+     "CrewAbbrev": "HRA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Treasure Coast Rowing Club A",
+     "CrewAbbrev": "TCRCA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "South Orlando Rowing Association A",
+     "CrewAbbrev": "SORAA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gulliver Prep School",
+     "CrewAbbrev": "GPS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Manatee County Youth Rowing A",
+     "CrewAbbrev": "MCYRA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club B",
+     "CrewAbbrev": "OCBCB",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Berkeley Prep School A",
+     "CrewAbbrev": "BPSA",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Belen Jesuit Prep School A",
+     "CrewAbbrev": "BJPSA",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Junior 1X Final B",
+   "EventNum": "8FB-F",
+   "entries": [
+    {
+     "Crew": "Orlando City Boat Club A",
+     "CrewAbbrev": "OCBCA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Berkeley Prep School B",
+     "CrewAbbrev": "BPSB",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sebastian River High School",
+     "CrewAbbrev": "SRHS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Belen Jesuit Prep School B",
+     "CrewAbbrev": "BJPSB",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "North Palm Beach Rowing Club",
+     "CrewAbbrev": "NPBRC",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "South Orlando Rowing Association B",
+     "CrewAbbrev": "SORAB",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Treasure Coast Rowing Club B",
+     "CrewAbbrev": "TCRCB",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Melbourne Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls 2nd Varsity 4X Final A",
+   "EventNum": "19FA-G",
+   "entries": [
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gainesville Area Rowing A",
+     "CrewAbbrev": "GARA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society A",
+     "CrewAbbrev": "OARSA",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gainesville Area Rowing B",
+     "CrewAbbrev": "GARB",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Plant High School",
+     "CrewAbbrev": "PHS",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "The Bolles School",
+     "CrewAbbrev": "TBS",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls 2nd Varsity 4X Final B",
+   "EventNum": "19FB-H",
+   "entries": [
+    {
+     "Crew": "Orlando Area Rowing Society B",
+     "CrewAbbrev": "OARSB",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Treasure Coast Rowing Club",
+     "CrewAbbrev": "TCRC",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sebastian River High School",
+     "CrewAbbrev": "SRHS",
+     "Place": 3,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys 2nd Varsity 4X Final A",
+   "EventNum": "20FA-I",
+   "entries": [
+    {
+     "Crew": "Belen Jesuit Prep School A",
+     "CrewAbbrev": "BJPSA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club",
+     "CrewAbbrev": "MBRC",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society",
+     "CrewAbbrev": "OARS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "First Coast Rowing Club",
+     "CrewAbbrev": "FCRC",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "The Bolles School",
+     "CrewAbbrev": "TBS",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Plant High School",
+     "CrewAbbrev": "PHS",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys 2nd Varsity 4X Final B",
+   "EventNum": "20FB-J",
+   "entries": [
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Belen Jesuit Prep School B",
+     "CrewAbbrev": "BJPSB",
+     "Place": 2,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Freshman 2X Final A",
+   "EventNum": "3FA-K",
+   "entries": [
+    {
+     "Crew": "NSU University School A",
+     "CrewAbbrev": "NUSA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society A",
+     "CrewAbbrev": "OARSA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club",
+     "CrewAbbrev": "OCBC",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Treasure Coast Rowing Club",
+     "CrewAbbrev": "TCRC",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Lake County Rowing Association",
+     "CrewAbbrev": "LCRA",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Vero Beach Rowing",
+     "CrewAbbrev": "VBR",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 8,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 9,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Freshman 2X Final B",
+   "EventNum": "3FB-L",
+   "entries": [
+    {
+     "Crew": "The Bolles School",
+     "CrewAbbrev": "TBS",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Boone High School",
+     "CrewAbbrev": "BHS",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Melbourne Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "NSU University School B",
+     "CrewAbbrev": "NUSB",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Berkeley Prep School",
+     "CrewAbbrev": "BPS",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society B",
+     "CrewAbbrev": "OARSB",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sebastian River Rowing",
+     "CrewAbbrev": "SRR",
+     "Place": 8,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Hillsborough High School",
+     "CrewAbbrev": "HHS",
+     "Place": 9,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Freshman 2X Final A",
+   "EventNum": "2FA-M",
+   "entries": [
+    {
+     "Crew": "North Palm Beach Rowing Club A",
+     "CrewAbbrev": "NPBRC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Manatee County Youth Rowing",
+     "CrewAbbrev": "MCYR",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gainesville Area Rowing A",
+     "CrewAbbrev": "GARA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "ROCCS",
+     "CrewAbbrev": "ROCCS",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "NSU University School A",
+     "CrewAbbrev": "NUSA",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Melbourne High School",
+     "CrewAbbrev": "MHS",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club",
+     "CrewAbbrev": "OCBC",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Freshman 2X Final B",
+   "EventNum": "2FB-N",
+   "entries": [
+    {
+     "Crew": "Orlando Area Rowing Society B",
+     "CrewAbbrev": "OARSB",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Belen Jesuit Prep School B",
+     "CrewAbbrev": "BJPSB",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gulliver Prep School",
+     "CrewAbbrev": "GPS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club A",
+     "CrewAbbrev": "MRCA",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club",
+     "CrewAbbrev": "MBRC",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gainesville Area Rowing B",
+     "CrewAbbrev": "GARB",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club B",
+     "CrewAbbrev": "MRCB",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Lightweight 1X Final A",
+   "EventNum": "13FA-O",
+   "entries": [
+    {
+     "Crew": "Lake County Rowing Association A",
+     "CrewAbbrev": "LCRAA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Episcopal School of Jacksonville",
+     "CrewAbbrev": "ESoJ",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Lake County Rowing Association B",
+     "CrewAbbrev": "LCRAB",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Space Coast Crew",
+     "CrewAbbrev": "SCC",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Scullers",
+     "CrewAbbrev": "SS",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Seminole County Area Rowing",
+     "CrewAbbrev": "SCAR",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Lightweight 1X Final B",
+   "EventNum": "13FB-P",
+   "entries": [
+    {
+     "Crew": "Cape Coral Rowing Club",
+     "CrewAbbrev": "CCRC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club",
+     "CrewAbbrev": "MBRC",
+     "Place": 2,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Lightweight 1X Final A",
+   "EventNum": "14FA-Q",
+   "entries": [
+    {
+     "Crew": "Lyman High School",
+     "CrewAbbrev": "LHS",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Episcopal School of Jacksonville",
+     "CrewAbbrev": "ESoJ",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club A",
+     "CrewAbbrev": "OCBCA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society A",
+     "CrewAbbrev": "OARSA",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Tampa Prep School",
+     "CrewAbbrev": "TPS",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "South Orlando Rowing Association",
+     "CrewAbbrev": "SORA",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society B",
+     "CrewAbbrev": "OARSB",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 8,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Manatee County Youth Rowing",
+     "CrewAbbrev": "MCYR",
+     "Place": 9,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Lightweight 1X Final B",
+   "EventNum": "14FB-R",
+   "entries": [
+    {
+     "Crew": "Pensacola Rowing Club",
+     "CrewAbbrev": "PRC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club B",
+     "CrewAbbrev": "OCBCB",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Vero Beach Rowing",
+     "CrewAbbrev": "VBR",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Hillsborough High School",
+     "CrewAbbrev": "HHS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Ransom Everglades School A",
+     "CrewAbbrev": "RESA",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Ransom Everglades School B",
+     "CrewAbbrev": "RESB",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Florida Rowing Center",
+     "CrewAbbrev": "FRC",
+     "Place": 8,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 9,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Lightweight 4X Final A",
+   "EventNum": "17FA-S",
+   "entries": [
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "First Coast Rowing Club",
+     "CrewAbbrev": "FCRC",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club A",
+     "CrewAbbrev": "MBRCA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "St. Thomas Aquinas High School",
+     "CrewAbbrev": "STAHS",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Our Lady of Lourdes Academy",
+     "CrewAbbrev": "OLoLA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club B",
+     "CrewAbbrev": "MBRCB",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Lightweight 4X Final A",
+   "EventNum": "18FA-T",
+   "entries": [
+    {
+     "Crew": "Miami Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club A",
+     "CrewAbbrev": "MBRCA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Vero Beach Rowing",
+     "CrewAbbrev": "VBR",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club B",
+     "CrewAbbrev": "MBRCB",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Hillsborough High School",
+     "CrewAbbrev": "HHS",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "ROCCS",
+     "CrewAbbrev": "ROCCS",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Lightweight 4X Final B",
+   "EventNum": "18FB-U",
+   "entries": [
+    {
+     "Crew": "The Bolles School",
+     "CrewAbbrev": "TBS",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Halifax Rowing Association",
+     "CrewAbbrev": "HRA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Cape Coral Rowing Club",
+     "CrewAbbrev": "CCRC",
+     "Place": 4,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Freshman 1X Final A",
+   "EventNum": "1FA-V",
+   "entries": [
+    {
+     "Crew": "First Coast Rowing Club",
+     "CrewAbbrev": "FCRC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "South Orlando Rowing Association A",
+     "CrewAbbrev": "SORAA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "South Orlando Rowing Association B",
+     "CrewAbbrev": "SORAB",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Melbourne Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club A",
+     "CrewAbbrev": "MRCA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "ROCCS",
+     "CrewAbbrev": "ROCCS",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Manatee County Youth Rowing",
+     "CrewAbbrev": "MCYR",
+     "Place": 8,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Cape Coral Rowing Club",
+     "CrewAbbrev": "CCRC",
+     "Place": 9,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Freshman 1X Final B",
+   "EventNum": "1FB-W",
+   "entries": [
+    {
+     "Crew": "Tampa Prep School",
+     "CrewAbbrev": "TPS",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club B",
+     "CrewAbbrev": "MRCB",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Edgewater High School",
+     "CrewAbbrev": "EHS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gainesville Area Rowing",
+     "CrewAbbrev": "GAR",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club A",
+     "CrewAbbrev": "OCBCA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Lake County Rowing Association",
+     "CrewAbbrev": "LCRA",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Plant High School",
+     "CrewAbbrev": "PHS",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 8,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 9,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Freshman 1X Final A",
+   "EventNum": "2FA-X",
+   "entries": [
+    {
+     "Crew": "North Palm Beach Rowing Club",
+     "CrewAbbrev": "NPBRC",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club A",
+     "CrewAbbrev": "OCBCA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "South Orlando Rowing Association A",
+     "CrewAbbrev": "SORAA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Halifax Rowing Association",
+     "CrewAbbrev": "HRA",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "ROCCS",
+     "CrewAbbrev": "ROCCS",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Cape Coral Rowing Club A",
+     "CrewAbbrev": "CCRCA",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Episcopal School of Jacksonville",
+     "CrewAbbrev": "ESoJ",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Lake County Rowing Association",
+     "CrewAbbrev": "LCRA",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Freshman 1X Final B",
+   "EventNum": "2FB-Y",
+   "entries": [
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club",
+     "CrewAbbrev": "MBRC",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club B",
+     "CrewAbbrev": "OCBCB",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club A",
+     "CrewAbbrev": "MRCA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Scullers A",
+     "CrewAbbrev": "SSA",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Gainesville Area Rowing",
+     "CrewAbbrev": "GAR",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Plant High School A",
+     "CrewAbbrev": "PHSA",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys 1st Varsity 2X Final C",
+   "EventNum": "24FC-Z",
+   "entries": [
+    {
+     "Crew": "Tampa Prep School",
+     "CrewAbbrev": "TPS",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando City Boat Club",
+     "CrewAbbrev": "OCBC",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Tampa Catholic High School",
+     "CrewAbbrev": "TCHS",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Hillsborough High School B",
+     "CrewAbbrev": "HHSB",
+     "Place": 5,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Junior 4X Final C",
+   "EventNum": "12FC-A",
+   "entries": [
+    {
+     "Crew": "Ransom Everglades School",
+     "CrewAbbrev": "RES",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Melbourne Rowing Club",
+     "CrewAbbrev": "MRC",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Tampa Catholic High School",
+     "CrewAbbrev": "TCHS",
+     "Place": 4,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Freshman 4X Final C",
+   "EventNum": "6FC-C",
+   "entries": [
+    {
+     "Crew": "Melbourne Rowing Club B",
+     "CrewAbbrev": "MRCB",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society B",
+     "CrewAbbrev": "OARSB",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club B",
+     "CrewAbbrev": "MBRCB",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Manatee County Youth Rowing",
+     "CrewAbbrev": "MCYR",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing B",
+     "CrewAbbrev": "TTRB",
+     "Place": 5,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Girls Junior 2X Final C",
+   "EventNum": "9FC-D",
+   "entries": [
+    {
+     "Crew": "Halifax Rowing Association",
+     "CrewAbbrev": "HRA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Ransom Everglades School A",
+     "CrewAbbrev": "RESA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing",
+     "CrewAbbrev": "TTR",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Academy of the Holy Names",
+     "CrewAbbrev": "AotHN",
+     "Place": 0,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Junior 2X Final C",
+   "EventNum": "10FC-E",
+   "entries": [
+    {
+     "Crew": "Space Coast Crew A",
+     "CrewAbbrev": "SCCA",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Treasure Coast Rowing Club A",
+     "CrewAbbrev": "TCRCA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "NSU University School A",
+     "CrewAbbrev": "NUSA",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Ransom Everglades School B",
+     "CrewAbbrev": "RESB",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Belen Jesuit Prep School B",
+     "CrewAbbrev": "BJPSB",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Manatee County Youth Rowing",
+     "CrewAbbrev": "MCYR",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Palm Beach Crew",
+     "CrewAbbrev": "PBC",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "NSU University School B",
+     "CrewAbbrev": "NUSB",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Junior 1X Final C",
+   "EventNum": "8FC-F",
+   "entries": [
+    {
+     "Crew": "Sarasota Scullers B",
+     "CrewAbbrev": "SSB",
+     "Place": 1,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Scullers A",
+     "CrewAbbrev": "SSA",
+     "Place": 2,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Space Coast Crew",
+     "CrewAbbrev": "SCC",
+     "Place": 3,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Manatee County Youth Rowing B",
+     "CrewAbbrev": "MCYRB",
+     "Place": 4,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew A",
+     "CrewAbbrev": "SCA",
+     "Place": 5,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Sarasota Crew B",
+     "CrewAbbrev": "SCB",
+     "Place": 6,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Beach Rowing Club B",
+     "CrewAbbrev": "MBRCB",
+     "Place": 7,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Ransom Everglades School",
+     "CrewAbbrev": "RES",
+     "Place": 8,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Freshman 2X Final C",
+   "EventNum": "4FC-H",
+   "entries": [
+    {
+     "Crew": "Vero Beach Rowing",
+     "CrewAbbrev": "VBR",
+     "Place": 0,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Belen Jesuit Prep School A",
+     "CrewAbbrev": "BJPSA",
+     "Place": 0,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Edgewater High School",
+     "CrewAbbrev": "EHS",
+     "Place": 0,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Team Tampa Rowing B",
+     "CrewAbbrev": "TTRB",
+     "Place": 0,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Space Coast Crew",
+     "CrewAbbrev": "SCC",
+     "Place": 0,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "North Palm Beach Rowing Club B",
+     "CrewAbbrev": "NPBRC",
+     "Place": 0,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Berkeley Prep School",
+     "CrewAbbrev": "BPS",
+     "Place": 0,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Tampa Prep School",
+     "CrewAbbrev": "TPS",
+     "Place": 0,
+     "PenaltyCode": ""
+    }
+   ]
+  },
+  {
+   "Event": "Boys Freshman 1X Final C",
+   "EventNum": "2FC-I",
+   "entries": [
+    {
+     "Crew": "South Orlando Rowing Association B",
+     "CrewAbbrev": "SORAB",
+     "Place": 0,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Orlando Area Rowing Society",
+     "CrewAbbrev": "OARS",
+     "Place": 0,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Manatee County Youth Rowing",
+     "CrewAbbrev": "MCYR",
+     "Place": 0,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Cape Coral Rowing Club B",
+     "CrewAbbrev": "CCRCB",
+     "Place": 0,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Boone High School",
+     "CrewAbbrev": "BHS",
+     "Place": 0,
+     "PenaltyCode": ""
+    },
+    {
+     "Crew": "Miami Rowing Club B",
+     "CrewAbbrev": "MRCB",
+     "Place": 0,
+     "PenaltyCode": ""
+    }
+   ]
+  }
+ ]
+}

@@ -13,6 +13,7 @@ import { HebdaPoints, WyHiPoints } from './components/WyandottePoints';
 import { SprintsPointsTraditional } from './components/SprintsPoints';
 import { StarsAndStripesPoints } from './components/StarsAndStripesPoints';
 import { HRAPoints } from './components/HRAPoints';
+import { FSRAScullingPoints, FSRASweepPoints } from './components/FSRAPoints';
 
 export interface PointsViewerInfo {
   name: string; /// User presentable string
@@ -88,5 +89,15 @@ export const PointsViewers: PointsViewerInfo[] = [
     name: 'HRA Masters Points Series',
     key: 'HRAPoints',
     ui: HRAPoints,
+  },
+  {
+    name: 'FSRA Sculling Championship',
+    key: 'FSRASculling',
+    ui: FSRAScullingPoints,
+  },
+  {
+    name: 'FSRA Sweep Championship',
+    key: 'FSRASweep',
+    ui: FSRASweepPoints,
   },
 ].sort((a, b) => a.name.localeCompare(b.name));
