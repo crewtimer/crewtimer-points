@@ -27,6 +27,39 @@ The visualizers utilize the [React framework](https://react.dev/) along with the
 * [Wy-Hi Regatta](docs/WyHiScoring.pdf) This points system uses a modified version of the Barnes System and awards scaled points based on if races are finals only or if heats were necessary. Full points are awarded for each boat class, regardless of event level.
 * [Chicago Sprints](docs/SprintsPoints.pdf) This points system uses a modified version of the Barnes System. The maximum points for an event is determined by the boat class and subsequent points are scaled based on the number of entries in the event.
 * [HRA Masters Points Series] (https://www.floridarowing.org/fmra/clubpnts.html) A modified US Rowing Points System for Florida masters regattas. Points are awarded to all non-composite finishers across sweep and sculling events, with separate overall, sweep, and sculling standings.
+* **FSRA Sculling Championship** and **FSRA Sweep Championship** (Florida Scholastic Rowing Association). Each event has its own points table by place. Places carry on from Final A into Final B and C. Heats, semis and races for lanes do not score. Only a team's A and B entries can score. A C entry, or any later entry, keeps its place but earns no points. There are two reports. The **Overall** report ranks all crews; team standings count each team's best 4 boats per gender. The **Scholastic** report keeps only scholastic crews and re-ranks them in the order they finished; team standings count each team's best 3 boats per gender. Each report shows Girls, Boys and Overall standings plus an event placing grid. A **Settings** tab shows the team list and points tables in use. See [FSRA configuration](#fsra-configuration).
+
+### FSRA configuration
+
+The 2026 FSRA team list (scholastic or club), events and points tables are built in ([src/calculators/FSRADefaults.ts](src/calculators/FSRADefaults.ts)). To change them for a regatta, add a JSON configuration in the CrewTimer Admin Panel. Settings under `fsra` apply to both championships. Settings under `fsraSculling` or `fsraSweep` apply only to that one and are applied after `fsra`.
+
+```json
+{
+  "fsra": {
+    "teams": {
+      "Example High School": "scholastic",
+      "Example Rowing Club": "club",
+      "Visiting Crew": "exclude",
+      "Plant High School": { "type": "scholastic", "aliases": ["Plant HS"] }
+    },
+    "countedBoats": { "overall": 4, "scholastic": 3 },
+    "unknownTeams": "exclude"
+  },
+  "fsraSculling": {
+    "points": { "BV4X": [50, 43, 37, 32, 28, 25, 23, 21, 19, 17] },
+    "events": [
+      { "code": "GL4X", "remove": true },
+      { "code": "MX2X", "num": 27, "name": "Mixed 2x", "gender": "Mixed", "points": [15, 13, 12] }
+    ]
+  }
+}
+```
+
+* `teams` adds or changes teams, keyed by the team name used in CrewTimer. A team name or any of its aliases can be used to change an existing team. Valid types are `scholastic`, `club` and `exclude`. An `exclude` team keeps its place but earns no points. Add `"replaceTeams": true` to use only the teams listed.
+* `points` replaces the points table for an event code. The first number is for 1st place. Places past the end of the list score 0.
+* `events` changes, adds or removes events by `code`. A new event needs `name` and `points`. An event matches finals named `<name> Final A`, `<name> Final B` and so on, ignoring case. Add `aliases` for other names. Add `"replaceEvents": true` to use only the events listed.
+* `countedBoats` sets how many of a team's best boats per gender count toward the standings.
+* `unknownTeams` sets how crews from teams not on the list are handled. `exclude` is the default: they keep their place but earn no points. `club` scores them as clubs. Any unknown team names are listed in a warning above the report.
 ## Adding a new points engine
 
 ### Prerequisites
