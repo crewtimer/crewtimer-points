@@ -20,8 +20,9 @@ import { SxProps } from '@mui/system';
 import { Theme } from '@mui/material/styles';
 import { PointsViewers } from '..';
 import LiveData from './LiveData';
+import { SelectTheme } from './ExampleTheme';
 import './App.css';
-import { FormControl, InputLabel, Select, MenuItem } from '@mui/material';
+import { FormControl, InputLabel, Select, MenuItem, Stack } from '@mui/material';
 import { UseDatum } from 'react-usedatum';
 
 /**
@@ -85,7 +86,10 @@ export const App = () => {
   const viewer = Viewer ? <Viewer results={results} /> : <></>;
   return (
     <Box sx={{ width: '100%', typography: 'body1' }}>
-      <SelectTestPage sx={{ marginBottom: '1em' }} />
+      <Stack direction='row' spacing={2} sx={{ paddingTop: '0.5em' }}>
+        <SelectTestPage sx={{ marginBottom: '1em' }} />
+        <SelectTheme />
+      </Stack>
       {viewer}
     </Box>
   );

@@ -61,6 +61,10 @@ const PlaceColors = [
   '#fff2cc', // 2rd
 ];
 
+/** Highlight a placing. The highlight is pale in every theme, so its text is always dark. */
+const placeStyle = (place = 0) =>
+  PlaceColors[place] ? { backgroundColor: PlaceColors[place], color: 'rgba(0, 0, 0, 0.87)' } : {};
+
 export interface ACATeamPointsProps {
   results: Results;
   nationals?: boolean;
@@ -125,9 +129,9 @@ export const ACATeamPoints: React.FC<ACATeamPointsProps> = ({
                   <Box>Combined Points By Club by Level</Box>
                   <Stack direction='row'>
                     <Box>Key:</Box>
-                    <Box sx={{ textAlign: 'center', width: '4em', backgroundColor: PlaceColors[1] }}>1st</Box>
-                    <Box sx={{ textAlign: 'center', width: '4em', backgroundColor: PlaceColors[2] }}>2nd</Box>
-                    <Box sx={{ textAlign: 'center', width: '4em', backgroundColor: PlaceColors[3] }}>3rd</Box>
+                    <Box sx={{ textAlign: 'center', width: '4em', ...placeStyle(1) }}>1st</Box>
+                    <Box sx={{ textAlign: 'center', width: '4em', ...placeStyle(2) }}>2nd</Box>
+                    <Box sx={{ textAlign: 'center', width: '4em', ...placeStyle(3) }}>3rd</Box>
                   </Stack>
                 </Stack>
               </HeaderTableCell>
@@ -161,19 +165,13 @@ export const ACATeamPoints: React.FC<ACATeamPointsProps> = ({
                   <TableCell align='center'>{clubpoints.place}</TableCell>
                   <TableCell sx={{ whiteSpace: 'nowrap' }}>{clubpoints.index}</TableCell>
                   <TableCell align='center'>{numPaddlers}</TableCell>
-                  <TableCell align='center' sx={{ backgroundColor: PlaceColors[clubpoints.place || 0] }}>
+                  <TableCell align='center' sx={placeStyle(clubpoints.place)}>
                     {clubpoints.points}
                   </TableCell>
                   {filteredLevelColumns.map((level) => {
                     const clubResult = levelTotals[level]?.find((lvlPoints) => lvlPoints.index === clubpoints.index);
                     return (
-                      <TableCell
-                        align='center'
-                        key={level}
-                        sx={{
-                          backgroundColor: PlaceColors[clubResult?.place || 0],
-                        }}
-                      >
+                      <TableCell align='center' key={level} sx={placeStyle(clubResult?.place)}>
                         {clubResult?.points || ''}
                       </TableCell>
                     );
@@ -247,13 +245,13 @@ export const ACAIndividualPoints: React.FC<ACATeamPointsProps> = ({ results, sho
           <HeaderTableCell colSpan={3}>Combined Points By Paddler by Level</HeaderTableCell>
           <TableCell align='right'>Key:</TableCell>
           <TableCell align='center'>
-            <Box sx={{ backgroundColor: PlaceColors[1] }}>1st</Box>
+            <Box sx={placeStyle(1)}>1st</Box>
           </TableCell>
           <TableCell align='center'>
-            <Box sx={{ backgroundColor: PlaceColors[2] }}>2nd</Box>
+            <Box sx={placeStyle(2)}>2nd</Box>
           </TableCell>
           <TableCell align='center'>
-            <Box sx={{ backgroundColor: PlaceColors[3] }}>3rd</Box>
+            <Box sx={placeStyle(3)}>3rd</Box>
           </TableCell>
         </TableRow>
         <TableRow>
@@ -274,20 +272,14 @@ export const ACAIndividualPoints: React.FC<ACATeamPointsProps> = ({ results, sho
             <StyledTableRow key={paddler.index}>
               <TableCell sx={{ whiteSpace: 'nowrap' }}>{paddler.index}</TableCell>
               <TableCell sx={{ whiteSpace: 'nowrap' }}>{paddlerClub[paddler.index]}</TableCell>
-              <TableCell align='center' sx={{ backgroundColor: PlaceColors[paddler.place || 0] }}>
+              <TableCell align='center' sx={placeStyle(paddler.place)}>
                 {paddler.points}
               </TableCell>
               {filteredLevelColumns.map((level) => {
                 const levelPoints = points.paddlerClassTotals[level] || [];
                 const paddlerResult = levelPoints?.find((lvlPoints) => lvlPoints.index === paddler.index);
                 return (
-                  <TableCell
-                    align='center'
-                    key={level}
-                    sx={{
-                      backgroundColor: PlaceColors[paddlerResult?.place || 0],
-                    }}
-                  >
+                  <TableCell align='center' key={level} sx={placeStyle(paddlerResult?.place)}>
                     {paddlerResult?.points || ''}
                   </TableCell>
                 );
